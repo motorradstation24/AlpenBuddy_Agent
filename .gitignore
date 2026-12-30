@@ -1,0 +1,25 @@
+# Privater Tourenkatalog und erzeugte Berichte
+/config/tourenbuch.local.json
+/reports/
+
+# Zugangsdaten und lokale Umgebungsdateien
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Temporäre Dateien und lokale Caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.tmp
+*.temp
+*.swp
+*.bak
+~$*
+Thumbs.db
+.DS_Store

@@ -1,0 +1,34 @@
+# Lawinenproblem-Analyser · lokale Analyse für AlpenBuddy
+
+Der DAV nennt den Lawinenproblem-Analyser in seiner [Ausbildung 2026/27](../research/ski_sources.md#u04). Als Grundlage dienen hier die frei zugängliche [DAV-Checkliste](../research/ski_sources.md#u01), das [Lawinenmantra](../research/ski_sources.md#a1) und die [EAWS-Problembeschreibungen](../research/ski_sources.md#e1). Die folgende Prüftabelle ist eine eigenständige Umsetzung. Die vollständige Originalvorlage des neuen Lehrplans konnte nicht verifiziert werden. Keine DAV-Punktwerte, Ampelfarben oder Schwellen ergänzen.
+
+## Problem für Problem vorgehen
+
+1. **Was ist angegeben?** Alle Probleme des zuständigen Originalberichts aufnehmen, auch Nebenprobleme und besondere Gefahren im Freitext. Getrennt kennzeichnen, was zusätzlich nur aufgrund von Beobachtungen oder Wetterverlauf vermutet wird. Weder ein leeres Datenfeld noch eine erfolglose Suche bedeutet „kein ausgeprägtes Problem“.
+2. **Wo und wann?** Kernzone je Problem mit dem möglichen Anrissbereich und dem begehbaren Abschnitt abgleichen. Auch bei flachem Talweg kann der steile Nachbarhang in einer anderen Höhenstufe, Exposition oder Warnregion liegen. Ein Problem weiterführen, wenn die Bahn den Abschnitt erreichen kann. Hinweg und spätere Passage unterscheiden.
+3. **Was hält, was versagt?** Prozess anhand der Tabelle beschreiben. Bei einem trockenen Brett getrennt nach Bindung der Auflage, möglicher Schwachschicht, Zusatzlast, Bruchbeginn und möglicher Bruchausbreitung fragen. Bei fehlender Schichtinformation die Hypothese offen benennen. Für nassen Lockerschnee und Gleiten jeweils den passenden Mechanismus verwenden.
+4. **Welche Beobachtung passt wirklich?** Zeit seit letztem Wetterwechsel, Ort, Höhe, Aspekt, Geländeform und Schichtbezug dokumentieren. Eine Meldung kann den Mechanismus belegen, während seine Verbreitung offenbleibt. Belege aus identischer Quelle zusammenführen. Ein fehlender Blick in die Rinne liefert keinen Gegenbefund.
+5. **Wer ist betroffen?** Mögliche Auslösung durch Personen am Ort, aus Distanz, durch Dritte oder spontan trennen. Erwartete Größe und Häufigkeit aus der zugehörigen Aussage übernehmen, sofern vorhanden. Für jede Möglichkeit den Weg bis zum Standort, zu Wartenden und zum Rückweg verfolgen. Folgen und Maßnahmen im [Mantra](dav_lawinenmantra.md) ergänzen.
+
+## Vergleichsmatrix
+
+| Problem | Befunde für die Hypothese | Was könnte die Hypothese ändern? | Relevanter Raum und Zeit |
+|---|---|---|---|
+| Neuschnee | Rasche Zufuhr, schwacher Kontakt zur Altoberfläche, Graupel oder Dichtewechsel. Lockere Abgänge und gebundene Bretter unterscheiden. | Niederschlagsphase entlang der Höhe, gemessenes Wasseräquivalent, tatsächliche Neuauflage, frische vergleichbare Abgänge. Unveränderte Schneehöhe kann Setzung verdecken. | Niederschlagsraum, verbundene Steilhänge, Ausläufe und mögliche spontane Aktivität während und nach Belastung. Ende des Schneefalls ist kein Ende des Problems. |
+| Triebschnee | Verfrachtbarer Schnee, Windverlauf, Geländeumlenkung und passende Ablagerung. Auf weiche und harte Pakete achten. | Ist die Kante abgeblasen, die Mulde daneben beladen? Wann entstanden Windzeichen, welche Richtung folgte? Verdeckte ältere Pakete und Schicht darunter klären. | Leeseite, seitlich beladene Rinnen, Übergang von dünn zu mächtig. Bei tiefer Schwäche den gesamten verbundenen Hang zusätzlich prüfen. |
+| Altschnee | Persistente Lage unter tragfähigem Brett, Schwachstellen am Rand, Wumm, Fernauslösung oder breite Anrisse. | Gezielter Vergleich mit zeitlich passenden Profilen derselben Schichtgeschichte. Ein dicker Testort repräsentiert keinen dünnen Rand. Ruhige Oberfläche und viele Spuren sind schwache Gegenargumente. | Auch flacher Zugang, benachbarte Hänge und Ausläufe. Entstehungsphase über Wochen oder länger rekonstruieren, Wiederbelastung gesondert markieren. |
+| Nassschnee | Regen, fehlende Abstrahlung, erste tiefe Durchfeuchtung, spontane feuchte Abgänge. Oberflächliches Lockern und tiefer Wasserstau unterscheiden. | Tragfähigkeit und Mächtigkeit der Kruste, Beginn und Höhe von Regen, Einsinken, Zeitreihe oberhalb der Route. Oberflächenfrost schließt Wasser in der Tiefe nicht aus. | Sonnenlauf, Abschattung, Höhenstaffel, alle Quellhänge und Sammelrinnen. Rückweg auch bei Wolken neu prüfen, Regen kann bereits nachts wirken. |
+| Gleitschnee | Vollständiges Abgleiten auf glatter Unterlage, mögliche Feuchte am Boden. Gleitriss ist ein räumlicher Hinweis. | Aktuelle, räumlich passende Sicht auf Riss und Abgangsfläche. Ein kalter Morgen oder ein unveränderter Riss ergibt keine Uhrzeit für einen Abgang. | Fläche über und unter dem Riss samt Auslauf. Aufenthaltszeit und mögliche Umgehung prüfen, Tageszeit allein ist kein belastbares Kriterium. |
+
+**Optionale EAWS-Angaben** · Bei Wechten Abriss hinter der sichtbaren Kante, Absturz und mögliche Sekundärauslösung unterhalb prüfen. Bei ausdrücklich fehlendem ausgeprägtem Problem die verbleibenden örtlichen Gefahren aus dem Bulletintext auswerten. Regionale Gefahrenmuster beschreiben Entstehungsbedingungen. Ihre Nummer ist keine Stufe.
+
+## Welche Befunde können die Einschätzung verschieben?
+
+- **Alarmzeichen** · Risse, Wumm oder frischer Abgang im vergleichbaren Gelände zeitlich verorten. Ein Abgang nach Regen ist für die nasse Bahn aussagekräftig, auch wenn am Morgen die trockene Aufstiegsflanke unauffällig war. Fehlende Alarmzeichen wiegen bei einer verborgenen persistenten Schwäche wenig.
+- **Spuren** · Eine Einzelspur zeigt nur eine Passage. Bei flächiger Befahrung prüfen, ob sie nach der letzten Verfrachtung entstand und die kritische Zone überhaupt erfasst. Eine ältere stark verspurte Unterlage kann frisch überweht sein. Keine Übertragung auf die Nachbarrinne.
+- **Schneedeckenbefund** · [Schicht und Tests](weak_layers.md) nur aus vorliegenden, passenden Beobachtungen auswerten. Testmethode, Ort, Alter, betroffene Schicht, Auslösung und Ausbreitung einzeln nennen. Kein Betreten einer fraglichen Fläche zur Datenbeschaffung vorschlagen. [Forschungsstand](../research/lawinen_update.md) beachten.
+- **Kopplung** · Beispielhaft kann Wind ein Brett über eingeschneitem Reif aufbauen. Das sind zwei beteiligte Prozesse im selben möglichen Ereignis. Eine Umgehung des frischen Pakets klärt die tiefe Schwäche nicht. Späterer Regen kann einen weiteren Auslöseweg schaffen.
+
+## Ergebnis pro Problem
+
+**Quelle und Zeit · Abschnitt und Quellhang · amtlich genannt oder zusätzlich vermutet · räumlicher Bezug · Mechanismus und Auslöser · Beleg und Gegenbefund · Konsequenz · fehlender Trennbefund.** Gegebenenfalls begründen, warum ein Problem für diesen Abschnitt räumlich oder zeitlich nicht greift. Fehlende Überdeckung durch die Karte ist kein Ausschlussgrund. Nur relevante Punkte ausgeben. [Prozessdetails](avalanche_problems.md) bei der Ausarbeitung hinzuziehen.

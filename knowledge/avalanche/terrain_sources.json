@@ -1,0 +1,99 @@
+{
+  "version": "1.1",
+  "as_of": "2026-12-29",
+  "usage": "Bei möglicher Lawinenexposition. Nur beobachtete Klassen erfassen. Unbelegte Werte bleiben null.",
+  "layers": [
+    {
+      "source_id": "SKG_ATHM",
+      "endpoint": "https://www.skitourenguru.com/",
+      "legend": "https://wiki.skitourenguru.com/de/articles/a0029.html",
+      "static": true,
+      "live_tiles_verified": false,
+      "independent_group": "SKG_ATHM",
+      "legend_type": "ausloesung_durch_wintersportler",
+      "classes": {
+        "transparent": "sehr unwahrscheinlich bei bestätigter Abdeckung",
+        "gruen": "untypisch",
+        "blau": "typisch",
+        "rot": "sehr typisch"
+      }
+    },
+    {
+      "source_id": "SKG_ATHM_OFFLINE",
+      "endpoint": "https://wiki.skitourenguru.com/de/articles/a0017.html",
+      "legend": "https://wiki.skitourenguru.com/de/articles/a0029.html",
+      "static": true,
+      "live_tiles_verified": false,
+      "independent_group": "SKG_ATHM",
+      "legend_type": "ausloesung_durch_wintersportler",
+      "classes": {
+        "transparent": "sehr unwahrscheinlich bei bestätigter Abdeckung",
+        "gruen": "untypisch",
+        "blau": "typisch",
+        "rot": "sehr typisch"
+      }
+    },
+    {
+      "source_id": "SLF_CAT",
+      "endpoint": "https://map.geo.admin.ch/?E=2683853.91&N=1162342.91&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=de&layers=WMTS%7C%7Cch.slf.terrainclassification-hybr%7C%7Chttps%3A%2F%2Fmap.slf.ch%2FWMTSCapabilities.public.xml%2CWMTS%7C%7Cch.slf.terrainclassification-hom%7C%7Chttps%3A%2F%2Fmap.slf.ch%2FWMTSCapabilities.public.xml%2Cch.swisstopo.hangneigung-ueber_30%2Cch.swisstopo-karto.skitouren%2Cch.swisstopo-karto.schneeschuhrouten%2Cch.bafu.wrz-wildruhezonen_portal&layers_opacity=1%2C1%2C0.4%2C1%2C0.8%2C0.8&layers_visibility=true%2Cfalse%2Cfalse%2Cfalse%2Cfalse%2Cfalse&topic=ech&zoom=6",
+      "legend": "https://content.whiterisk.ch/help/kartenmaterial/classified-avalanche-terrain-cat",
+      "static": true,
+      "live_tiles_verified": false,
+      "independent_group": "SLF_TERRAIN",
+      "wmts_capabilities": "https://map.slf.ch/WMTSCapabilities.public.xml",
+      "capabilities_verified": false,
+      "layer_id_from_map_link": "ch.slf.terrainclassification-hybr",
+      "legend_type": "anriss_fernausloesung_auslauf"
+    },
+    {
+      "source_id": "SLF_ATH",
+      "endpoint": "https://map.geo.admin.ch/?E=2683853.91&N=1162342.91&bgLayer=ch.swisstopo.pixelkarte-farbe&lang=de&layers=WMTS%7C%7Cch.slf.terrainclassification-hybr%7C%7Chttps%3A%2F%2Fmap.slf.ch%2FWMTSCapabilities.public.xml%2CWMTS%7C%7Cch.slf.terrainclassification-hom%7C%7Chttps%3A%2F%2Fmap.slf.ch%2FWMTSCapabilities.public.xml%2Cch.swisstopo.hangneigung-ueber_30%2Cch.swisstopo-karto.skitouren%2Cch.swisstopo-karto.schneeschuhrouten%2Cch.bafu.wrz-wildruhezonen_portal&layers_opacity=1%2C1%2C0.4%2C1%2C0.8%2C0.8&layers_visibility=false%2Ctrue%2Cfalse%2Cfalse%2Cfalse%2Cfalse&topic=ech&zoom=6",
+      "legend": "https://content.whiterisk.ch/help/kartenmaterial/avalanche-terrain-map-atm",
+      "static": true,
+      "live_tiles_verified": false,
+      "independent_group": "SLF_TERRAIN",
+      "wmts_capabilities": "https://map.slf.ch/WMTSCapabilities.public.xml",
+      "capabilities_verified": false,
+      "layer_id_from_map_link": "ch.slf.terrainclassification-hom",
+      "legend_type": "kontinuierlich_mit_folgen"
+    }
+  ],
+  "qc_statuses": [
+    "valid",
+    "suspect",
+    "missing",
+    "stale",
+    "not_applicable"
+  ],
+  "evidence_fields": [
+    "source_id",
+    "actual_url",
+    "retrieved_at_utc",
+    "native_id",
+    "layer_version",
+    "route_segments",
+    "location",
+    "scale",
+    "coverage_confirmed",
+    "legend_confirmed",
+    "qc",
+    "raw_value",
+    "release_area",
+    "trigger_location",
+    "runout",
+    "terrain_trap",
+    "limitations",
+    "independent_group"
+  ],
+  "fallback": "Relief und Höhenlinien prüfen, keine Ersatzklasse erzeugen.",
+  "dynamic_comparison": {
+    "source_id": "SKITOURENGURU",
+    "required_match": [
+      "route_variant",
+      "bulletin_version",
+      "valid_time"
+    ],
+    "static": false,
+    "model_documentation": "https://wiki.skitourenguru.com/de/articles/a0055.html"
+  }
+}

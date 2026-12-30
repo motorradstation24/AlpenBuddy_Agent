@@ -1,0 +1,8 @@
+# AlpenBuddy – Wissensbasis Alpine Meteorologie
+Stand 27.12.2026 · deutsch · eigenständig und repository-unabhängig.
+**Einstieg:** [25 Praxisfragen](../knowledge/weather_interpretation/Leitfragen.md), [Kennwerte](../knowledge/weather_interpretation/Kennwerte.md), [Fachindex](../knowledge/alpine_meteorology/INDEX.md), [Anwendungsindex](../knowledge/weather_interpretation/INDEX.md). Agenten-Einstieg: [.agents/skills/alpine-meteorology/SKILL.md](../.agents/skills/alpine-meteorology/SKILL.md).
+Die Wissensbasis trennt beobachtete Wetterantriebe, Modellwerte, Rechnungen, Näherungen und Materialhypothesen. Sie nutzt die DAV-Unterlagen als Einstieg und Originalquellen in vier Sprachen. Keine Software, Datenbank oder laufende Tourenberatung.
+Wichtig: nie Luftfrost mit Durchfrierungstiefe, Niederschlag mit Neuschneehöhe, Nullgradgrenze mit Schneefallgrenze oder Windchill mit Materialtemperatur gleichsetzen. Keine Sicherheitsfreigabe allein aus Wetterdaten.
+[Quellen](../knowledge/research/met_sources.md) · [DAV-Abgleich](../knowledge/research/met_dav_review.md) · [Datenmatrix](../knowledge/research/met_data_requirements.md) · [Recherchebericht](../knowledge/research/met_research_report.md) · [Lücken](../knowledge/research/met_research_gaps.md).
+## Prüfbilanz
+[Prüfbericht](../knowledge/research/met_test_review.md) mit 36 separat formulierten Aufgaben, eingefrorenen Erstlösungen und einem getrennten Prüfschlüssel. Eigenprüfung, kein unabhängiger Nachweis operativer Prognosegüte. Reale Fälle mit publizierten Ereignisdaten und klaren Grenzen; gewünschte Pilotlinien nicht vollständig evaluiert, keine erfundenen Zeitreihen.

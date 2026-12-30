@@ -1,0 +1,104 @@
+{
+  "schema_version": "2.0",
+  "snapshot_utc": "2026-12-28T14:45:16Z",
+  "source": "AlpineMeteo public website bulk JSON (undocumented website interface, not contractual integration API)",
+  "join_key": "_internalid",
+  "station_registry": {
+    "url": "https://alpinemeteo.com/data/station.json",
+    "fields": {
+      "station_id": "_internalid",
+      "station_name": "_name",
+      "latitude": "_latitude",
+      "longitude": "_longitude",
+      "elevation_m": "_altitude",
+      "country_region": "_region",
+      "station_lastseen": "_lastseen"
+    },
+    "count": 3104
+  },
+  "layers": {
+    "wind_speed": {
+      "url": "https://alpinemeteo.com/data/vw.json",
+      "value_field": "_vw",
+      "unit": "km/h",
+      "label_de": "Windgeschwindigkeit",
+      "type": "measurement",
+      "snapshot_station_count": 1504
+    },
+    "wind_gust": {
+      "url": "https://alpinemeteo.com/data/vwmax.json",
+      "value_field": "_vwmax",
+      "unit": "km/h",
+      "label_de": "Böe",
+      "type": "measurement",
+      "snapshot_station_count": 1158
+    },
+    "air_temperature": {
+      "url": "https://alpinemeteo.com/data/ta.json",
+      "value_field": "_ta",
+      "unit": "°C",
+      "label_de": "Temperatur Luft",
+      "type": "measurement",
+      "snapshot_station_count": 2517
+    },
+    "surface_temperature": {
+      "url": "https://alpinemeteo.com/data/tss.json",
+      "value_field": "_tss",
+      "unit": "°C",
+      "label_de": "Temperatur Oberfläche",
+      "type": "measurement",
+      "snapshot_station_count": 328
+    },
+    "snow_depth": {
+      "url": "https://alpinemeteo.com/data/hs.json",
+      "value_field": "_hs",
+      "unit": "cm",
+      "label_de": "Schneehöhe",
+      "type": "measurement",
+      "snapshot_station_count": 1149
+    },
+    "snow_delta_24h": {
+      "url": "https://alpinemeteo.com/data/hs24h.json",
+      "value_field": "_hsd",
+      "unit": "cm",
+      "label_de": "Schneedifferenz 24 h",
+      "type": "derived",
+      "snapshot_station_count": 1133
+    },
+    "surface_hoar": {
+      "url": "https://alpinemeteo.com/data/surfacehoar.json",
+      "value_field": null,
+      "unit": null,
+      "label_de": "Evtl. Oberflächenreifbildung",
+      "type": "derived_membership_indicator",
+      "snapshot_station_count": 263
+    },
+    "wind_direction": {
+      "url": "https://alpinemeteo.com/data/dw.json",
+      "value_field": "_dw",
+      "unit": "°",
+      "label_de": "Windrichtung",
+      "type": "measurement",
+      "snapshot_station_count": 1490
+    }
+  },
+  "history": {
+    "status": "not_usable_encrypted_values",
+    "reason": "tested relative seven day endpoint returned encrypted val values; no supported readable AlpineMeteo history access established",
+    "recommended": "persist permitted bulk map snapshots prospectively, or use independent direct provider APIs"
+  },
+  "station_metadata": {
+    "url_template": "https://alpinemeteo.com/alpinemeteoapi/v1/station/{station_id}",
+    "tested_examples": 5,
+    "scope": "metadata only"
+  },
+  "counts": {
+    "stations": 3104,
+    "with_map_data": 2703,
+    "without_map_data": 401,
+    "independent_provider_stations": 1078,
+    "independent_provider_records": 1079,
+    "future_lastseen": 246,
+    "flagged_values": 20
+  }
+}

@@ -1,0 +1,15 @@
+# Offene Nachweise und Grenzen (priorisiert)
+**P0 – nicht als operative Tourenentscheidung nutzen**
+- Rubihorn/Carpe Diem: exakte Begehungszeit, Stations-ID/Höhen/Expositionen, zeitgleiche Modellprofile, tatsächliche Material-/Wandbefunde fehlen. Begehungsbericht identifiziert grob die Route, kein Frost-/Eiswandnachweis.
+- Ortler-Nordwestwand: gewünschte Firn-/Eislinie eindeutig georeferenzieren; berichteter Eisfall ist nicht automatisch diese Route. Gletscherbefund und aktuelle/archivierte Messreihe fehlen. Keine Substitution durch klassische Nordwand ohne Klärung.
+- Reale Fälle A/B/C enthalten publizierte Messwerte/Zeiträume, aber keine durchgängigen stündlichen Rohzeitreihen, keine archivierten Prognoseläufe. Fall A mit Profil/Sondierung, B/C nur Niederschlag; keine vollständige paarweise Station-Modell-Profil-Vergleichstabelle. Fall B Grono historische Höhe, aktuelle Station-ID/Koordinaten/Sensor nicht geprüft; Fall C Stationsstammdaten fehlen.
+- Für lokale Materialreaktionen (Grasfestigkeit, Eisbindung, Firntragfähigkeit, Triebschneeakkumulation, Felsnässe) keine validierten meteorologischen Schwellen. Direkte Befunde und Fachwissen zwingend.
+**P1 – wissenschaftliche Ergänzung**
+- Eine datierte GFS-500-hPa-Karte (19.10.2007 12 UTC, +36 h) in der DAV-PPSX ausgewertet. Für die Fälle A–C passend datierte Boden-/Höhenkarten und Laufzeiten noch nicht vollständig erhoben; publizierte Ereigniskarten allein erfüllen diesen Teil nicht vollständig.
+- Ortsspezifische Fälle für Allgäu, Sellrain/Kühtai und Ortler sowie französische Westalpen: lokale Messnetzprofile, genaue Anströmungen und reale Vergleichsfälle noch zu erheben; hier als Hypothesen ausgewiesen, nicht als nachgewiesene Klimatologie.
+- DAV-Foliensatz: keine native Wiedergabe (Animation/F.67, drei EMF) und keine vollständige Prüfung aller externen Links. PDF-Seitenkontaktbögen bestätigen Grafiken/Gliederung, einzelne kleine Kartenbeschriftungen nicht hinreichend lesbar; nicht ausgedacht. 
+- Externe Quellen: mehrere einschlägige Abschnitte geöffnet, andere nur Originalextrakt, kein vollständiger systematischer Review aller Volltexte. ECMWF-Wahrscheinlichkeitsseite direkt nicht erreichbar, PMC direkter Aufruf CAPTCHA (Wiley/PMC-Textauszüge nutzbar). Literatur zur Thermodynamik spezieller Graspolster, Gletscherwind, Strahlungsgeometrie, Verdunstung und Wolkenmikrophysik vertiefen; aktuelle lokale Strahlungs-/UV-/Kälteempfehlungen einzelner Dienste ergänzen.
+- Prüffälle: redaktionelle Eigenprüfung, kein unabhängiger Fachreview, kein blindes Modell-Retrieval-Testset, keine reale Vorhersagevalidierung. Numerische Beispiele zeigen Rechenlogik, nicht kalibrierte Modellgüte. 
+**P2 – weitergehende methodische Arbeit**
+- Unsicherheitsband je Messgröße/Station und Modell-Lead aus echten Daten validieren, serielle Abhängigkeit/stationsspezifische Fehler und Radar-Gauge-Verhalten quantifizieren.
+- Feedbackbogen anwenden, mehrere unabhängige Fälle/Gegenfälle sammeln; fachliche Regel erst nach Nachweis ändern.

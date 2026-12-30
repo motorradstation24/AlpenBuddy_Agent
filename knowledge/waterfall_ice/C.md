@@ -1,0 +1,19 @@
+# C · Von der Station an die Wand
+
+## Vier getrennte Orte
+
+**R** Vergleiche Modellhöhe, Exposition und geglättete Gittertopografie mit Stationshöhe, Sensorumfeld und Standortgeschichte. Prüfe gleichzeitig Talboden, freie Hangstation und möglichst eine Station oberhalb des Liefergebiets. Ordne dann Niederschlagsphase und Schneespeicher dem Liefergebiet zu. Zerlege die Wand mindestens in Kopf, freie Mitte, geschützten Rand und Fuß. Eine gut getroffene Taltemperatur validiert die Wind- oder Strahlungsprognose an keinem dieser Teile. [B ICE-007](../research/ice_sources.md#ice-007) [A ICE-003](../research/ice_sources.md#ice-003)
+
+Bei Inversion kann die Temperatur aufwärts zunehmen. Föhn kann über einem Kaltluftsee wehen und am Kopf einsetzen, während der Fuß kalt bleibt. Zeitgleich ansteigende Temperatur, fallende relative Feuchte und Winddrehung nur oben sprechen dafür. Eine besonnte ungeschützte Messung kann einen ähnlichen Temperatursprung vortäuschen. Prüfe Strahlungsschutz und Wind an einer Vergleichsstation. Der in Argentière verwendete Betrag 0,6 K je 100 m war eine Studienannahme. Bei Schichtwechsel, unbekannter Durchmischung oder gegensätzlichem Tagesgang keine Korrektur mittels festem Gradienten. [B ICE-007](../research/ice_sources.md#ice-007) [A ICE-002](../research/ice_sources.md#ice-002)
+
+## Welche Temperatur?
+
+- Trockene Lufttemperatur beschreibt die Luft am Sensor. Die Feuchtkugeltemperatur kennzeichnet idealisierte Verdunstungskühlung eines belüfteten nassen Sensors. Trockener Wind kann zugleich sensible Wärme zuführen und Verdunstung verstärken. Das Vorzeichen der Summe bleibt ohne Feuchte und Oberflächenzustand offen. [B ICE-009](../research/ice_sources.md#ice-009) [A ICE-003](../research/ice_sources.md#ice-003)
+- Wasser am Austritt kann wärmer sein als am Fuß. Fels speichert frühere Erwärmung. Die äußere Haut kann rasch auskühlen, während ein innerer Kanal nahe dem Schmelzpunkt bleibt. Ein Infrarotbild erfasst die sichtbare Oberfläche, Reflexion und nasse Stellen erschweren die Deutung. D · Für die Grenzfläche fehlt ein gleichwertiger Fernersatz. [A ICE-002](../research/ice_sources.md#ice-002) [A ICE-003](../research/ice_sources.md#ice-003)
+- Bei Regen Masse und Wärmeeintrag prüfen, bei Schnee zunächst Auflage, Sichtverlust und mögliche spätere Schmelze. Bei Mischphase beide fortführen. Eine windversetzte Sprühfahne kann die Leeseite benetzen, während das Zentrum trocken erscheint. [A ICE-003](../research/ice_sources.md#ice-003) [A ICE-005](../research/ice_sources.md#ice-005), Übertragung D.
+
+## Synthetisches Paar · gleiche Station, andere Energiebilanz
+
+Station −2 °C von 09 bis 13 Uhr, wolkenlos. Westlich einer offenen Südostwand steht ein Grat. Prüfe für jeden Zeitpunkt Sonnenazimut und Höhe gegen den lokalen Horizont am jeweiligen Wandpunkt, danach Einfallswinkel auf die geneigte Fläche und Abschattung durch Überhang. Angenommen, nur der Kopf erhält 10–11 Uhr direkte Sonne. Schnee gegenüber kann zusätzlich reflektieren, dunkler Fels Energie aufnehmen und später langwellig abgeben. Ein nasser Kopf bei trockenem Fuß wäre vereinbar. Gegenhypothese ist ein Quellpuls. Eine wandernde Schattengrenze mit mitwandernder Nässe stützt die erste Erklärung. [A ICE-003](../research/ice_sources.md#ice-003) [B ICE-008](../research/ice_sources.md#ice-008), D
+
+In der engen Schlucht bleibt direkte Sonne aus. Kleiner Himmelsausschnitt mindert zugleich die Wirkung einer klaren Nacht, wenn wärmere Wände einen großen Teil des Sichtfelds füllen. Kaltluftabfluss oder Windabschirmung können den Vergleich umkehren. Bei ähnlicher Lufttemperatur liefert tiefe Bewölkung typischerweise mehr Gegenstrahlung als klarer Himmel. Ohne Horizont, Bewölkung und Wandwind ist auch die Reihenfolge der nächtlichen Abkühlung offen. [B ICE-008](../research/ice_sources.md#ice-008) [B ICE-007](../research/ice_sources.md#ice-007) [A ICE-003](../research/ice_sources.md#ice-003), D
