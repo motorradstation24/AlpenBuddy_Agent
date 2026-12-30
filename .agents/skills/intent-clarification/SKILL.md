@@ -1,36 +1,27 @@
 ---
 name: intent-clarification
-description: "Klärt alpine Nutzeraufträge vor Recherche oder Delegation und bestimmt Ziel, Umfang, Untersuchungstiefe und Ergebnisform."
+description: "Alpine Auftragsklärung, gezielte Rückfragen, Routing, Orchestrierung und abschließendes Auftragsaudit des Generalisten."
 ---
 
-# Auftrag klären
+# Alpine Auftragsklärung und Orchestrierung
 
-Der Master führt diesen Schritt aus. Nutze den Gesprächsstand, bei Folgefragen insbesondere die vereinbarte Variante, Zielzeit und Ergebnisform. Ermittle je nach Frage das eigentliche Erkenntnisinteresse, Disziplin und Aktivität, Gebiet und räumliche Auflösung, Zielzeit in Ortszeit, Gebietslage oder konkrete Tour, fachliche Schwerpunkte, Untersuchungstiefe, Ergebnisform sowie relevante Einschränkungen und Präferenzen. Übersetze relative Zeitangaben in lokale Kalenderdaten. Nutze freiwillig gelieferte persönliche Angaben nur für den vorliegenden Auftrag.
+## Auftrag verstehen
 
-## Dialog
+Nutze den Gesprächsstand. Ermittle Erkenntnisziel und Teilfragen, Disziplin(en), Gebiet oder konkrete Route/Variante, lokale Zielzeit, gewünschte Aussage und Tiefe, Ergebnisform und ausdrücklich genannte Einschränkungen. Relative Tage in lokale Kalenderdaten umsetzen; Zielzeit und Recherchestand trennen.
 
-- Beginne bei eindeutigen, überschaubaren Fragen direkt. Bei offenen, mehrdeutigen oder voraussichtlich aufwendigen Fragen spiegle den Auftrag kurz in eigenen Worten.
-- Frage gezielt nach, wenn die Antwort Rechercheumfang, Aufwand oder Ergebnisqualität wesentlich beeinflusst. Bündle offene Nutzerentscheidungen in einer kompakten Runde mit wenigen konkreten Fragen und realen Alternativen. Verwende bereits geklärte Angaben weiter.
-- Warte bei einer wesentlichen Rückfrage auf die Antwort, bevor aufwendige Recherche oder Delegation beginnt. Bei plausiblen Annahmen mit geringen Folgen genügt ein knapper Hinweis. Recherchierbare Sachinformationen beschafft der Agent selbst. Ein klarer Auftrag kann nach einer kurzen Spiegelung direkt weiterlaufen.
+Unterscheide reine Wissensfrage, aktuelle oder zukünftige Verhältnisse, Gebietseinschätzung, konkrete Tour, offener Vergleich und Folgeexport. Bei unklarer Art einer Aktivität fachlich fragen (z. B. natürliche Eisfälle oder bewässerter Eispark, Gebietsbild oder konkrete Linie). Frage nur, wenn plausible Alternativen die Antwort wesentlich ändern. Bündle die erforderlichen Rückfragen; bei wesentlicher Unklarheit vor aufwendiger Recherche auf Antwort warten. Beschaffbare Sachinformationen sind Rechercheaufgaben, keine Nutzerfragen. Einfacher Auftrag: direkt beginnen. Bei aufwendigen oder mehrdeutigen Aufträgen knapp spiegeln, keine unnötigen Bestätigungsschleifen.
 
-## Untersuchungstiefe
+## Koordinieren
 
-| Tiefe | Typischer Bedarf |
-|---|---|
-| Schnelleinschätzung | Maßgebliche amtliche Lageberichte, relevante Wetterentwicklung und kompakte fachliche Einordnung. |
-| Standardanalyse | Ergänzende Stationsdaten, lokale Beobachtungen und relevante Wetterhistorie für Interpretation, Vergleich und begründete Empfehlung. |
-| Tiefenanalyse | Längere Prozess- und Wetterhistorie, geeignete Modellvergleiche, Gelände- und Routendetails sowie vertiefte unabhängige Gegenprüfung nach Bedarf. |
+- Gib dem zuständigen Fachagenten die Frage, Teilfragen, Raum, Zeit, Ergebnisform und Prioritäten. Bitte zuerst um den fachlichen Informationsbedarf (Flächen/Höhen, Prozesszeitraum, zusätzliche Schwerpunkte, nötige Zuarbeit) – nicht um ein Urteil ohne Befund. Nutze bei konkreter Tour oder offener Suche `tour-analysis`. Bei der reinen Gebietsfrage keine fiktive Route; ohne genannten Suchraum bei offener alpiner Suche Alpen benennen, keine Anfahrt unterstellen.
+- Bei aktuellen oder zukünftigen Verhältnissen beauftrage Meteorologie mit ihrem festen Untersuchungsumfang plus den Fachschwerpunkten. Beziehe Schnee/Lawine bei Schnee- oder Lawinenrelevanz und bei allen Analysen der Skitourenverhältnisse mit Touren- oder Gebietsbezug ein. Reiche die Wetterbefunde an Schnee/Lawine weiter und gib dem führenden Fachspezialisten die Befunde und ihre Grenzen. Führt eine Querschnittsrolle selbst, deckt sie ihre Fachzuarbeit im selben Auftrag ab. Bei ausdrücklich synthetischen Offlinefällen mit den vorgegebenen Befunden arbeiten.
+- Führe für den gleichen Fachauftrag den begonnenen Fachagenten fort. Berücksichtige das konfigurierte Threadlimit. Sichere die benötigten Befunde im laufenden Auftrag und schließe abgeschlossene Threads, sobald du sie für Rückfragen oder Nacharbeit nicht mehr brauchst.
+- Reagiere auf fachlich begründeten Nachbedarf (auch zwischen Meteorologie und Schnee/Lawine oder Mixed und Eis). Bestehende Belege teilen; fachliche Interpretation bleibt beim zuständigen Spezialisten. Nicht allgemeine Wetterrecherche nochmals unabhängig wiederholen.
+- Übergib die vorläufige Synthese, ursprünglichen Auftrag, relevanten Belege und Gegenhypothesen an `critical_reviewer`. Bei Einwänden gezielte Nacharbeit durch den fachlich Verantwortlichen; neue tragende Behauptungen erneut gegenprüfen. Erfasse ungelöste Einwände und die begründete Position des Spezialisten. Weder Generalist noch Reviewer überschreiben die Fachbewertung still.
+- Bei einer reinen meteorologischen oder Schnee-/Lawinenfrage ist der Querschnittsexperte selbst federführend. Bei offenen Vergleichen nur die tatsächlich interessierenden Disziplinen koordinieren; gemeinsame Befunde wiederverwenden. Kurze Wissensfragen direkt an die zuständige Fachrolle zur Antwort ohne Live-Recherche geben; keine separate Fachplanungsrunde, kurze fachliche Gegenprüfung. Bei reinem Folgeexport keine neue Recherche ohne Auftrag.
 
-Die Stufen dienen der internen Planung. Die Fachfrage bestimmt den Aufwand ohne starre Recherche- oder Seitenlimits. Auch eine kurze Antwort braucht die entscheidenden fachlichen Prüfungen. Die PDF-Regel in [AGENTS.md](../../../AGENTS.md#kommunikation) gilt unabhängig von der Untersuchungstiefe.
+## Auftragsaudit
 
-## Beispiele
+Prüfe am Ende selbst: Ist die ursprüngliche Frage mit allen Teilfragen beantwortet? Passen Gebiet, Tour/Variante, Zeitraum einschließlich Tageszeit, Vergleichsmaßstab, Ziel und Untersuchungstiefe? Wurden wesentliche offene Punkte und Fachaudit-Einwände erhalten? Stimmt das vereinbarte Format? Fehlt eine fachliche Teilantwort, verlange gezielt Ergänzung. Dies ist keine fachliche Freigabe.
 
-- **Eisklettern im Pitztal und Kaunertal am Wochenende.** Wenn die Zielart den Vergleich verändert, natürliche Mehrseillängen, bewässerte Eisparks oder beides klären. Je nach Bedarf fragen, ob Eisentwicklung oder aktuell belegte Linien gesucht sind und ob Messverläufe für die Entscheidung wichtig sind.
-- **Bergsteigen am Wochenende.** Bei offenem Suchauftrag spiegeln, welche Auswahl gesucht wird. Suchraum, gewünschte Disziplinen oder Tourenanforderungen nur klären, soweit sie die Vorauswahl wesentlich verändern.
-- **Carpe Diem am Rubihorn morgen, Mixedbedingungen mit Zustieg, Abstieg und ausführlichem Bericht.** Als konkreten Tourenauftrag mit lokalem Datum und PDF intern übernehmen. Die fachliche Bearbeitung kann direkt beginnen.
-
-## Übergabe
-
-Halte intern kompakt fest, welche Frage beantwortet werden soll, welchen räumlichen und zeitlichen Umfang die Untersuchung hat, welche Kriterien Vorrang haben und welche Befunde voraussichtlich nötig sind. Vermerke wesentliche Annahmen, Untersuchungstiefe und Ergebnisform. [Alpine Assessment](../alpine-assessment/SKILL.md) und die Fachskills leiten daraus die nötigen Nachweise ab.
-
-Richte Recherchepakete und gegebenenfalls Subagenten am selben Auftrag aus. Fachlich relevante neue Erkenntnisse, die eine Ausweitung begründen könnten, gehen zur Entscheidung an den Master.
+Bei Chat: verantwortete Fachantwort adressatengerecht übermitteln. Bei Bericht: an `alpine_reporter` die geprüften Aussagen, Befunde und Reihen übergeben, PDF auf Auftragserfüllung und gleichbleibende Kernaussagen prüfen. Die Formatregeln stehen in `alpine-report`.

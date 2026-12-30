@@ -5,10 +5,8 @@ description: Feuchte, Abtrocknung, Felsoberflächentemperatur, Wind, Griffqualit
 
 # Alpines Felsklettern
 
-**Vor der Recherche:** Wann endet die Wasserzufuhr tatsächlich? Regenende gegen nachlaufendes Sicker- und Schmelzwasser prüfen. Lokalen Horizont und Wandflucht für direkte Sonne, Schatten und Wandtemperatur zur Passagezeit ermitteln. Wind und Feuchte für Griffbedingungen, frühestes Gewitterfenster für exponierten Ausstieg und Abstieg beschaffen. Bei Lawinenbezug `avalanche` anwenden.
-
 ## Auslöser und Abgrenzung
-Nutze bei Wetter- und Zustandsfragen zu trockenem, griffigem und thermisch zumutbarem Fels; insbesondere nach Regen, bei Nebel, Tau, Wind und wechselnden Expositionen. Keine Klettertechnik, keine Bemessung der Fels-/Sicherungsfestigkeit, keine Tourenfreigabe. Meteorologie liefert lokale Wetter- und Strahlungsverläufe. Bei Schnee/Eis in der Linie gegebenenfalls Mixed, Firn/Nordwände bzw. Eisklettern ergänzen; Lawinengefahren an Zustieg/Abstieg separat. Bei fehlenden ergänzenden Fachskills bleiben diese Fragen offen, auch wenn direkt gelieferte Daten verwertbar sind.
+Nutze bei Wetter- und Zustandsfragen zu trockenem, griffigem und thermisch zumutbarem Fels; insbesondere nach Regen, bei Nebel, Tau, Wind und wechselnden Expositionen. Keine Klettertechnik, keine Bemessung der Fels-/Sicherungsfestigkeit, keine Tourenfreigabe. Meteorologie liefert verbindlich den gemeinsamen Wetterbefund: besonders Zeitpunkt, Häufigkeit, Dauer und Menge des letzten Niederschlags, Regenaussicht, Vorfeuchte, Strahlung, Lufttemperatur, Feuchte und Wind einschließlich regionaler Besonderheiten. Bei Schnee/Eis ggf. die passende gezielte Fachzuarbeit anfordern; Schnee-/Lawinenexperte bei Relevanz für Zustieg, Einzugsräume und Abstieg. Fehlende Fachbefunde kennzeichnen.
 
 ## Wissen laden
 - [INDEX](../../../knowledge/rock_climbing/INDEX.md), [Praxiswissen](../../../knowledge/rock_climbing/praxiswissen.md).
@@ -20,7 +18,7 @@ Nutze bei Wetter- und Zustandsfragen zu trockenem, griffigem und thermisch zumut
 Route/Variante, Geländeabschnitte und Uhrzeiten, Höhe, Exposition und lokaler Horizont, Überhang/Platte/Riss/Verschneidung/Band, Einzugsgebiet oberhalb, Gestein und örtliche Regeln. Niederschlagsverlauf (Menge/Dauer/Ende/Schlagrichtung), Vorfeuchte, Wolken/Nebel, Feuchte/Taupunkt, Temperatur und Wind/Böen, geplante Sonne und Abschattung, Schmelzwasser. Fotos/Berichte mit genauer Zeit, Linienbezug und Beobachtungsgegenstand. Stationslage, Messhöhe und Unsicherheit bekannt machen.
 
 ## Prüfreihenfolge
-1. Segmentiere Zustieg, Einstieg, Schlüsselpassage, spätere Seillängen, Standplätze, Ausstieg und Abstieg. Berücksichtige deren jeweilige lokale Geometrie statt nur die generelle Wandorientierung.
+1. Segmentiere Zustieg, Einstieg, Schlüsselpassage, spätere Seillängen, Standplätze, Ausstieg und Abstieg. Berücksichtige deren jeweilige lokale Geometrie statt nur die generelle Wandorientierung. Ausgeprägte Verschattung, Risse, Verschneidungen, Platten, Überhänge, Wasserzuflüsse von oben und ablaufendes Schmelzwasser getrennt betrachten. Zustiegs- und Wanddauer, Zeitpunkt spätere Seillängen/Standplätze, Abstieg sowie Wetterverschlechterung und Tageslicht bis Rückkehr berücksichtigen. Bei Gebietsfragen Expositionen, Höhen und regionales Mikroklima vergleichen und ggf. passende Referenzrouten belegen.
 2. Prüfe Quellenpassung und erstelle Zeitlinie seit relevantem Regen-/Schmelz-/Nebelereignis, einschließlich Sättigung davor, Nacht und weiterer Prognose. Veraltete Befunde nach neuem Benetzungsereignis neu bewerten.
 3. Bestimme Wasserzufuhr (Regen, Ablauf, Sickerwasser, Tau/Nebel, schmelzender Schnee) und Abtrocknungsbedingungen. Trenne sichtbare Oberflächenfeuchte von gespeicherter Feuchte und Felszustand. Oberfläche < Taupunkt begünstigt Kondensation, nicht Abtrocknung.
 4. Berücksichtige Gestein, Klüftung, Oberflächenstruktur, polierte Griffe, lose Schuppen und Schutzvorschriften. Keine pauschale Trockenzeit aus Gesteinsname, Regenmenge oder Wettermodell. Nassen/noch feuchten empfindlichen Sandstein nicht als geeignet bewerten.

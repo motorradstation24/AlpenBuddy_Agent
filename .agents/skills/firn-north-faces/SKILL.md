@@ -1,14 +1,12 @@
 ---
 name: firn-north-faces
-description: Verhältnisse steiler Schnee-, Firn- und Eiswände in den Alpen samt vergletschertem Zustieg, Wandübergang, Wiedergefrieren, Exposition und späterem Abstieg interpretieren.
+description: "Firn-, Eiswand-, Nordwand- und klassische Hochtouren einschließlich apere Abschnitte, Gletscher, Spalten, Randkluft, Wetter, Tageszeit und Abstieg beurteilen."
 ---
 
 # Firn- und Nordwände
 
-**Vor der Recherche:** Saisonale Akkumulation und Ausaperung mit aktuellen Bildern von Gletscher, Bergschrund, Randkluft und Wandübergang abgleichen. Für Haftung über Blankeis und Tragfähigkeit die Durchfeuchtung vor der Nacht und Wiedergefriertiefe prüfen. Besonnung von Stein- und Eisschlagquellen gegen Passagezeiten einschließlich spätem Abstieg stellen. Bei Lawinenbezug `avalanche` anwenden.
-
 ## Auslöser und Abgrenzung
-Nutze bei Fragen nach Firnauflage, Blankeis, Trittschnee, Spalten/Schneebrücken, Bergschrund/Randkluft, Wiedergefrieren und Zeitfenstern an steilen hochalpinen Schnee- und Eiswänden. Keine Tourenfreigabe, keine Sicherungs-/Spaltenrettungsanleitung, keine eigene Lawinenprognose. Meteorologie liefert höhen- und zeitaufgelöste Wetterinformationen, Lawinenkunde die abschnittsbezogene Gefährdung, Eisklettern besondere Eisstrukturen. Wenn keine Fachskills vorhanden sind, nutze gelieferte Daten und kennzeichne offenen Fachanteil.
+Nutze bei Fragen nach Firnauflage, Blankeis, Trittschnee, Spalten/Schneebrücken, Bergschrund/Randkluft, Wiedergefrieren und Zeitfenstern an hochalpinen Schnee- und Eiswänden oder klassischen Hochtouren mit aperen und vergletscherten Passagen. Keine Tourenfreigabe, keine Sicherungs-/Spaltenrettungsanleitung, keine eigene Lawinenprognose. Meteorologie liefert verbindlich höhen- und zeitaufgelöste Wetterinformationen (besonders Nachtabstrahlung, Nullgradgrenze, Wind, Gewitter, Niederschlag und Prognosesicherheit), Schnee/Lawine bei Schnee- oder Lawinenrelevanz die abschnittsbezogene Einordnung, bei besonderen Eisstrukturen ggf. gezielte Zuarbeit aus Eisklettern. Ein stabiles Hoch allein belegt weder Gletscherbegehbarkeit noch ausreichendes Wiedergefrieren oder tragfähige Schneebrücken. Bei fehlenden Befunden den betroffenen Anteil offenlassen.
 
 ## Wissen laden
 - [INDEX](../../../knowledge/firn_north_faces/INDEX.md), [Praxiswissen](../../../knowledge/firn_north_faces/praxiswissen.md).
@@ -26,7 +24,7 @@ Route/Variante, Zustieg und tatsächlicher Wandübergang, Wandabschnitte und exp
 4. Interpretiere Wiedergefrieren aus Vorgeschichte der Durchfeuchtung, Abkühlungsdauer, Strahlung/Wolken, Luftaustausch und Wärme. Oberflächenkruste ≠ tiefer Frost; harte Oberfläche kann Fortbewegung erleichtern und zugleich Sturzfolgen verschärfen.
 5. Gletscherübergang als eigenständige Geometrie- und Tragfähigkeitsfrage. Spalten, Bergschrund, Randkluft, Brücken getrennt; keine Annahme der Passierbarkeit aus Station, Fotos in Ferne oder Einzelberichten.
 6. Je Abschnitt und Zeitpunkt: Beobachtung → Prozess → Folge → Gegenhypothese → entscheidender Zusatzbefund. Trenne Fortbewegung, Absicherbarkeit, objektive Gefahren (u. a. Stein-/Eisschlag, Seracs, Wechten, Lawinen) und Belastung. Gletscherabbrüche nicht aus Uhrzeit, Frost oder fehlender Aktivität ableiten.
-7. Zeige bedingte Tagesgangtendenz und Unsicherheit bei Verzug. Keine numerischen Freigabewerte. Ein unbekannter Übergang oder Abstieg bleibt unbekannt, auch bei guter Wandtendenz.
+7. Zeige bedingte Tagesgangtendenz und Unsicherheit bei Verzug. Berücksichtige Gesamtdauer vom Aufbruch bis zum Abstieg/Rückkehr, beleuchtete/erwärmte Schlüsselpassagen, Nacht vor der Tour, Gewitterentwicklung und mögliche Abweichung vom Zeitplan. Bei klassischen Hochtouren auch apere Geh-/Kletterpassagen, Schutt, Steinschlag, geänderte Gletscherzugänge und Übergang zur Abstiegsroute eigenständig einordnen; bei Gebietsfragen nach Höhe/Exposition und Tourentyp differenzieren. Keine numerischen Freigabewerte. Ein unbekannter Übergang oder Abstieg bleibt unbekannt, auch bei guter Wandtendenz.
 
 ## Antwortmuster
 Kurze Erwartung für den angefragten Zeitraum, entscheidende Passage voranstellen.

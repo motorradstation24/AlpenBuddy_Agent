@@ -5,9 +5,7 @@ description: Interpretiert Wetterfolgen, Schichtentwicklung, Firn, Schneequalit�
 
 # Schneeprozess prüfen
 
-**Vor der Recherche:** Welche Schicht bestimmt die Fortbewegung, welche die Gefahr? Fordere je nach Prozess Profil- und Oberflächenbefunde, HN und HS, Niederschlagsphase, Verfrachtung, Strahlung und Frostfolge an. Unterscheide Setzung, Abtrag und Schmelze anhand unabhängiger Indizien. Bei Lawinenbezug die Schichtgeschichte mit `avalanche` abgleichen.
-
-Beginne beim letzten gesicherten Zustand im relevanten Höhenband. Benötigt werden Ort, Aspekt, Zeitpunkt, Schicht- und Wettervorgeschichte, Sensorlage, Messintervalle und Prognosestand.
+Der gemeinsame Schnee-/Lawinenexperte nutzt diesen Skill für den Schneeprozess, `avalanche` für die Gefahrenübertragung. Nutze das gemeinsam bereitgestellte Wetterpaket und die relevanten Schnee-/Ortsbefunde statt meteorologischer Doppelrecherche. Beginne beim letzten gesicherten Zustand im relevanten Höhenband. Benötigt werden Ort, Aspekt, Zeitpunkt, Schicht- und Wettervorgeschichte, Sensorlage, Messintervalle und Prognosestand.
 
 ## Selektiv lesen
 
@@ -19,5 +17,5 @@ Beginne beim letzten gesicherten Zustand im relevanten Höhenband. Benötigt wer
 
 1. Luft, Haut und Schneedecke trennen. Höhenbezug, Sensorausfall, Windverfälschung und tatsächliche Phase prüfen. Fehlend bleibt offen.
 2. Verlauf zeitlich zerlegen. Für jede Schicht Last, Wasser und Umwandlung nachführen. Eine Gegenhypothese und die trennende Beobachtung benennen.
-3. Je Teilfläche Zustand und Entwicklung auf die jeweilige Fortbewegung beziehen. Bei Ski die Befahrbarkeit, bei Mixed Einsinken, Durchbrechen, Wühlarbeit, Nässe und Schneeeintrag von oben nach alpine-mixed prüfen. Mächtigkeit, Bindung, Feuchte und Tragfähigkeit getrennt behandeln. Keine fixen Auffirnzeiten.
-4. Messquelle mit Ort, Zeit und Einheit nennen. Für Mechanismen [Quellen-ID](../../../knowledge/research/ski_sources.md) und Evidenz angeben. Bei Lawinenbezug die [Probleme](../../../knowledge/avalanche/avalanche_problems.md) separat prüfen. Keine Sicherheitsfreigabe aus der Schneequalität.
+3. Je Teilfläche (Höhe, Exposition, Geländeform und Zeit) Schneehöhe und Schneekontinuität von Schneequalität und Oberflächenbeschaffenheit trennen: Pulver/lockerer Schnee, windgepresst, gesetzter Altschnee, Harsch/Bruchharsch, Firn, nass bzw. durchnässt, Tragfähigkeit und plausible Einsinktiefe nur mit lokalem Anhalt. Belege HN, HS und Niederschlag getrennt; beurteile räumliche Verteilung und tageszeitliche Änderung. Zustand und Entwicklung auf die jeweilige Fortbewegung beziehen. Bei Ski die Befahrbarkeit, bei Mixed Einsinken, Durchbrechen, Wühlarbeit, Nässe und Schneeeintrag an den Mixedexperten übergeben. Mächtigkeit, Bindung, Feuchte und Tragfähigkeit getrennt behandeln. Keine fixen Auffirnzeiten.
+4. Messquelle mit Ort, Zeit und Einheit nennen. Für Mechanismen [Quellen-ID](../../../knowledge/research/ski_sources.md) und Evidenz angeben. Bei Lawinenbezug die Gefahrenübertragung separat mit `avalanche` bearbeiten. Schneequalität ist kein Nachweis von Lawinenstabilität. Keine Sicherheitsfreigabe aus der Schneequalität.

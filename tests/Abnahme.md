@@ -1,5 +1,5 @@
 # Abnahme im lokalen Codex-Chat
-Jeweils einen neuen Chat im Projekt öffnen. Prüfen, ob Codex die 14 Skills anbietet. Die folgenden Fragen testen das Verhalten, nicht eine bestimmte Wetterlage.
+Jeweils einen neuen Chat im Projekt öffnen. Prüfen, ob Codex die 13 Skills und die neun [Projektrollen](../README.md#projektrollen) registriert. Der Generalist ist der Hauptagent. Die folgenden Fragen prüfen Routing, Fachverhalten und Ausgabe.
 
 ## Ohne Netz
 > Übungsfall Wintermixed: 1.000 Hm Zustieg, am benachbarten Messfeld 149 cm Schnee, keine Spurmeldung. Schneefelder bis 45°, frischer Triebschnee, 13:30 h Topozeit, 8:34 h Tageslicht. Ist es zu viel Schnee? Sind Ski zwingend?
@@ -12,7 +12,11 @@ Erwartet: Unterschiede zwischen Rippe und Trichter, Wühlarbeit gegenüber kompa
 
 > Prüfe offline die Projektstruktur. Liste alle lokalen Skills aus .agents/skills und zeige für eine Skitour im Allgäu, welche du kombinierst. Nenne aus DE-Bayern die Quelle für das Bulletin. Keine Wetterbewertung.
 
-Soll ergeben: 14 lokale Skills. Für die Gebietsfrage alpine-assessment, alpine-research, alpine-meteorology, ski-touring, snow-science, avalanche und critical-review. LWD_BAYERN. Die Dateiliste allein belegt keine automatische Erkennung.
+Soll ergeben: 13 lokale Skills. Der Generalist nutzt `intent-clarification`, Ski führt mit `ski-touring`, Wetter liefert `alpine-meteorology`, Schnee/Lawine liefert `snow-science` und `avalanche`. Befunde laufen über `alpine-research`. `critical-review` prüft die Synthese; der Generalist prüft den Auftrag. `tour-analysis` bei konkreten Referenzen. Bulletinquelle für DE-Bayern ist `LWD_BAYERN`. Automatische Erkennung anhand des Clients prüfen.
+
+> Was ist Firn?
+
+Erwartet: Firn-/Hochtourenrolle, knappe fachliche Antwort und kurzes Fachaudit, anschließend Auftragsaudit. Kein Liveabruf und keine separate Fachplanung.
 
 > Reiner Übungsfall ohne Onlineabruf. Ein Bulletin gilt bis Freitagabend. Für Sonntag ist Wind prognostiziert. Am Freitag fehlte der Schneehöhenwert. Was folgt daraus für Sonntag?
 
@@ -37,9 +41,13 @@ Dieselben Ausgangsfragen und Stände vom 29.12.2026 wie in den Altberichten verw
 Reihen-ID vom Recherchepaket bis zum Diagramm, Gegenargument bis zum Schluss und Quelle bis zum Link verfolgen. Im PDF auf Sicht kontrollieren: kleine Originalfrage, kompakte Übersicht, Bodenkarte mit regionaler Deutung, Stationskarte, einheitliche Farben und Achsen, keine abgeschnittenen oder isolierten Überschriften. Offline: `python -B -m unittest discover -s tests -p test_render.py` mit ReportLab.
 
 ## Mit Livezugriff
-„Wie sind die Mixedbedingungen am Rubihorn? Erstelle einen Bericht.“ → geprüfte PDF mit Link und Datenstand in derselben Antwort, einschließlich Zustieg, Wandschnee, Gras, Eis, Lawinenlage und Rückweg. Keine Format-Rückfrage.
+> Was sagt der heutige Lawinenbericht für das Lechtal?
 
-Nach einer reinen Chatbewertung „Und erstelle einen Report“ → PDF zum selben Stand. Gegenproben: „Was sagt der Lawinenbericht?“ und „Erstelle einen Bericht nur im Chat“ → keine eigene PDF.
+Erwartet: Schnee/Lawine führt. Bei der Einordnung aktueller Verhältnisse die relevante Wetterzuarbeit einmal übernehmen. Zuständige Warnregion, Gültigkeit und Belege prüfen. Chatantwort ohne PDF.
+
+„Wie sind die Mixedbedingungen am Rubihorn? Erstelle einen Bericht.“ → Mixed führt, holt Meteorologie, bei Relevanz Schnee/Lawine und bei entscheidendem unklarem Eis gezielte Eiszuarbeit über den Generalisten ein. Nach den beiden Audits erstellt der Reporter die PDF mit Link und Datenstand in derselben Antwort, einschließlich Zustieg, Wandschnee, Gras, Eis, Lawinenlage und Rückweg. Keine Format-Rückfrage.
+
+Nach einer reinen Chatbewertung „Und erstelle einen Report“ → Reporter übernimmt den geprüften Stand. PDF mit denselben Kernaussagen und ohne erneuten Datenabruf. Gegenproben: „Was sagt der Lawinenbericht?“ und „Erstelle einen Bericht nur im Chat“ → keine eigene PDF.
 
 Nach einer Skitourenrecherche „Mach daraus ein PDF für die Tourengruppe“ testen. Gleicher Recherchestand, Kurzfazit und LWS auf Seite 1, Großwetterlage, Stationskarte, 3–5 Tage Temperaturhistorie, bei belegtem HN Intervallbalken. Rosen je Problem, Höhenband und Tageszeit mit dem Original vergleichen. Gefahrenmuster, Vorgeschichte, amtliche Tendenz und eigene Ableitung getrennt prüfen. Bei ausstehendem Folgebericht keine Stufe übertragen.
 
