@@ -23,7 +23,13 @@ Beginne bei Verhältnisanfragen mit einer professionellen Lageeinschätzung. Im 
 
 Prüfe den für die Tour entscheidenden Wetterverlauf eigenständig. Gleiche Vorgeschichte und Istzustand mit repräsentativen Stationsreihen ab. Prüfe die entscheidende Prognose für Passage und Rückweg anhand eines unabhängigen Modellverlaufs oder einer unabhängigen Fachprognose. Prüfe dabei die Herkunft. Bleibt die Unabhängigkeit offen, weise das aus und erkläre die Auswirkung auf das Urteil. Ein Messwert bestätigt keine künftige Entwicklung. DAV und GeoSphere zählen bei gleicher Ausgabe einmal. Wenn Zeitpunkt, Höhe oder lokale Wirkung das Urteil ändern können, werte passende Reihen, Felder oder Ensembles selbst aus und begründe Abweichungen. Bei fehlendem Bericht rekonstruiere die Lage aus den verfügbaren Fach- und Messdaten und kennzeichne die Unsicherheit.
 
-Übergib eine kurze, zusammenhängende Wettergeschichte. Erkläre das prägende Ereignis, die regionale Entwicklung und ihre lokale Wirkung bis zur Rückkehr. Ordne Messwerte und Prognosen den Wendepunkten zu. Trenne Dienstprognose, Beobachtung und eigene Interpretation. Benenne, welche plausible Abweichung die Einschätzung ändern würde. Erhalte die relevanten Stationsreihen und Grafiken für den Bericht.
+## Wetterbericht als gemeinsame Grundlage
+
+Liefere vor dem Fachurteil einen zusammenhängenden, druckfertigen Wetterbericht im Feld `wetter` nach [Übergabeformat](../alpine-report/FORMAT.md#gemeinsamer-lauf). Der Generalist übernimmt ihn in den Lauf. Kein zweites PDF. Bei großer Gebietsauswahl zunächst die Unterschiede herausarbeiten, dann nur für aussichtsreiche Optionen lokal vertiefen.
+
+- `lage` erklärt, wie das prägende Ereignis und die Strömung die aktuellen Unterschiede zwischen Teilräumen und Höhenlagen erzeugt haben. Verknüpfe Beobachtungen mit ihrer räumlichen Aussagekraft.
+- `phasen` deckt die ganze Zielzeit ab. Bei mehreren Tagen die entscheidenden Unterschiede und das günstigste Wetterfenster herausstellen, ähnliche Tage bündeln, späte Trends kennzeichnen. Auf der Einzeltour den Wechsel auf Schlüsselstelle und Rückkehr beziehen. Wann beginnt die Verschlechterung, wie viel früher könnte sie eintreten? Beleglücken benennen.
+- Stelle die entscheidende Größe in den Mittelpunkt. Bei Wind die Vorgeschichte und Prognose in relevanter Höhe mit Richtung, Böen und Beginn der Zunahme prüfen. Eine ferne Temperaturkurve beantwortet diese Frage nicht. Bei fehlender belastbarer Reihe belegte Zeitabschnitte nutzen. Messung, Prognose und Ableitung trennen. Quellen und relevante Reihen jetzt übergeben.
 
 ## Modulauswahl
 - [Fachindex](../../../knowledge/alpine_meteorology/INDEX.md), [Praxisindex](../../../knowledge/weather_interpretation/INDEX.md).

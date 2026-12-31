@@ -410,11 +410,11 @@ def layout(d):
     pages=[{'title':d['activity_name'],'blocks':overview}]
     body=[]
     for key,title in chapters:
-        if key=='comparison' and key not in d:
+        if key in ('comparison','conclusion') and key not in d:
             continue
         rows=d[key]
         check(isinstance(rows,list) and rows,'Inhalt fehlt: '+key)
-        if key=='weather' and not any('synoptic_map' in b for b in rows):
+        if key=='weather' and 'synoptic_note' in d and not any('synoptic_map' in b for b in rows):
             rows=[*rows,{'text':d['synoptic_note']}]
         if key=='sources':
             check(any(b.get('url') for b in rows),'Quellenlink fehlt')
@@ -482,11 +482,53 @@ def create(d):
     c.save()
     return buf.getvalue()
 
-if __name__=='__main__':
-    source,dest=map(Path,sys.argv[1:])
+def validate_block(b):
+    # Dieselbe Prüfung wie beim späteren Export, ohne PDF oder Netzabruf.
+    block(Canvas(io.BytesIO(), pagesize=A4), H-110, b, chart_scales([b]))
+
+
+def main():
+    import argparse
+    import lauf
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--wetter", type=Path, help="Wetterbefund und Reihen vor Fachurteil prüfen")
+    mode.add_argument("--freeze", type=Path, help="Fachübergabe vor Chatabschluss prüfen")
+    parser.add_argument("source", nargs="?", type=Path)
+    parser.add_argument("dest", nargs="?", type=Path)
+    args = parser.parse_args()
+    if args.wetter:
+        if args.source or args.dest:
+            parser.error("--wetter erwartet nur den Laufordner")
+        lauf.collect(args.wetter, validate_block, weather_only=True)
+        return
+    if args.freeze:
+        if args.source or args.dest:
+            parser.error("--freeze erwartet nur den Laufordner")
+        lauf.freeze(args.freeze, validate_block)
+        return
+    if not args.source or not args.dest:
+        parser.error("Eingabe und PDF-Ziel angeben")
+    folder, dest = args.source.parent, args.dest
     check(dest.suffix.lower()=='.pdf','PDF-Ziel angeben')
-    pdf=create(json.loads(source.read_text(encoding='utf-8-sig')))
+    data = lauf.read(args.source)
+    managed = (data.pop("laufpflicht", False) or (folder / "lauf.json").exists()
+               or (folder / "stand.json").exists() or any(folder.glob("*.beleg.json"))
+               or folder.resolve().parent.name == "laeufe")
+    if managed:
+        data = lauf.assemble(folder, data, validate_block)
+    elif "pages" not in data:
+        print("Alt-/Einzeleingabe ohne geprüfte Fachübergabe.", file=sys.stderr)
+    pdf = create(data)
     dest.parent.mkdir(parents=True,exist_ok=True)
     with dest.open('xb') as f:
         f.write(pdf)
     print(dest.resolve())
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except (ValueError, KeyError, TypeError, OSError, AttributeError) as exc:
+        sys.exit(f"Exportprüfung fehlgeschlagen: {exc}")
