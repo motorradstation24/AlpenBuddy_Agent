@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-31",
   "scope": "Alps; key publicly accessible/free noncommercial products, not exhaustive",
   "agent_instruction_file": "AlpenBuddy_Quellenreferenz_2026-12-29.md",
   "priority": {
@@ -8,7 +8,7 @@
     "P1": "supplement/cross-check",
     "P2": "secondary/orientation"
   },
-  "source_count": 82,
+  "source_count": 85,
   "sources": [
     {
       "id": "LWD_EUREGIO",
@@ -21,7 +21,20 @@
       "endpoint": "https://static.avalanche.report/bulletins/latest/EUREGIO_de_CAAMLv6.json",
       "documentation": "https://lawinen.report/more/open-data",
       "contains": "Gefahrenstufen, Höhen, Expositionen, Probleme, Schneedeckenaufbau, Tendenz, Gültigkeit; GM ggf. customData.LWD_Tyrol.dangerPatterns",
-      "limits": "CC BY 4.0 für eigene Berichte; fremde aggregierte Berichte nicht automatisch abgedeckt; User-Agent, Fair Use, Regionen aus Payload prüfen"
+      "limits": "CC BY 4.0 für eigene Berichte; fremde aggregierte Berichte nicht automatisch abgedeckt; User-Agent, Fair Use, Regionen aus Payload prüfen",
+      "bulletin_pages": {
+        "Übersicht": "https://lawinen.report/bulletin/latest",
+        "Gesamtausgabe": "https://lawinen.report/simple/EUREGIO_de.html",
+        "AT-Tirol": "https://lawinen.report/simple/AT-07_de.html",
+        "AT-Kaernten": "https://lawinen.report/simple/AT-02_de.html",
+        "IT-Suedtirol": "https://avalanche.report/simple/IT-32-BZ_de.html",
+        "IT-Trentino": "https://avalanche.report/simple/IT-32-TN_de.html"
+      },
+      "clusters": [
+        "Lawine",
+        "Schnee",
+        "Skitour"
+      ]
     },
     {
       "id": "LWD_SALZBURG",
@@ -34,7 +47,15 @@
       "endpoint": "https://static.at-05.lawinen-warnung.eu/bulletins/latest/AT-05_de_CAAMLv6.json",
       "documentation": "https://static.at-05.lawinen-warnung.eu/simple/AT-05_en.html",
       "contains": "Gefahrenstufen, Höhen, Expositionen, Probleme, Bericht, Gültigkeit",
-      "limits": "Nutzungsbedingungen des zuständigen LWD prüfen; nicht mit Wetterstationen verwechseln"
+      "limits": "Nutzungsbedingungen des zuständigen LWD prüfen; nicht mit Wetterstationen verwechseln",
+      "bulletin_pages": {
+        "AT-Salzburg": "https://lawine.salzburg.at/"
+      },
+      "clusters": [
+        "Lawine",
+        "Schnee",
+        "Skitour"
+      ]
     },
     {
       "id": "LWD_OBEROESTERREICH",
@@ -47,7 +68,15 @@
       "endpoint": "https://static.at-04.lawinen-warnung.eu/bulletins/latest/AT-04_de_CAAMLv6.json",
       "documentation": "https://oberoesterreich.avalanche-warnings.eu/",
       "contains": "Bulletin, Problem, Exposition, Höhenlage, Gültigkeit",
-      "limits": "Ausgabedatum und Regionsabdeckung prüfen; Betreiberbedingungen prüfen"
+      "limits": "Ausgabedatum und Regionsabdeckung prüfen; Betreiberbedingungen prüfen",
+      "bulletin_pages": {
+        "AT-Oberoesterreich": "https://oberoesterreich.avalanche-warnings.eu/"
+      },
+      "clusters": [
+        "Lawine",
+        "Schnee",
+        "Skitour"
+      ]
     },
     {
       "id": "LWD_NIEDEROESTERREICH",
@@ -60,7 +89,15 @@
       "endpoint": "https://static.at-03.lawinen-warnung.eu/bulletins/latest/AT-03_de_CAAMLv6.json",
       "documentation": "https://www.geosphere.at/de/themen/katastrophenschutz/lawinen",
       "contains": "Bulletin, Problem, Exposition, Höhenlage, Gültigkeit",
-      "limits": "Betreiberbedingungen prüfen"
+      "limits": "Betreiberbedingungen prüfen",
+      "bulletin_pages": {
+        "AT-Niederoesterreich": "https://www.lawinenwarndienst-niederoesterreich.at/infos/lawinenwarnbericht-albina/index.html"
+      },
+      "clusters": [
+        "Lawine",
+        "Schnee",
+        "Skitour"
+      ]
     },
     {
       "id": "LWD_VORARLBERG",
@@ -73,7 +110,15 @@
       "endpoint": "https://static.at-08.lawinen-warnung.eu/bulletins/latest/AT-08_de_CAAMLv6.json",
       "documentation": "https://www.lawinen-warnung.eu/",
       "contains": "Bulletin, Problem, Exposition, Höhenlage, Gültigkeit",
-      "limits": "Betreiberbedingungen prüfen"
+      "limits": "Betreiberbedingungen prüfen",
+      "bulletin_pages": {
+        "AT-Vorarlberg": "https://warnung.vorarlberg.at/vtgdb/dist/index.html"
+      },
+      "clusters": [
+        "Lawine",
+        "Schnee",
+        "Skitour"
+      ]
     },
     {
       "id": "LWD_STEIERMARK",
@@ -86,7 +131,15 @@
       "endpoint": "https://static.at-06.lawinen-warnung.eu/bulletins/latest/AT-06_de_CAAMLv6.json",
       "documentation": "https://lawine-steiermark.at/content/api/open_data_stmk.html",
       "contains": "Bulletin, Lawinenprobleme, Höhen/Expositionen, Gültigkeit; Lizenzseite auch Messungen, Profile, Ereignisse",
-      "limits": "CC BY 4.0, jeweils Originalquelle angeben"
+      "limits": "CC BY 4.0, jeweils Originalquelle angeben",
+      "bulletin_pages": {
+        "AT-Steiermark": "https://lawine-steiermark.at/lawinenbericht/aktueller-lagebericht"
+      },
+      "clusters": [
+        "Lawine",
+        "Schnee",
+        "Skitour"
+      ]
     },
     {
       "id": "SLF_BULLETIN",
@@ -99,7 +152,15 @@
       "endpoint": "https://aws.slf.ch/api/bulletin/caaml/de/json",
       "documentation": "https://aws.slf.ch/api/bulletin/caaml",
       "contains": "CAAML, Gefahrenstufe ggf. Unterstufe, Problem, Höhe, Exposition, Gültigkeit, Text, nächste Aktualisierung; v5 auch Listen/Archive",
-      "limits": "CC BY 4.0; offizielle Warnregionen separat; activeAt und gültige Zeit prüfen"
+      "limits": "CC BY 4.0; offizielle Warnregionen separat; activeAt und gültige Zeit prüfen",
+      "bulletin_pages": {
+        "CH-FL": "https://whiterisk.ch/de/conditions"
+      },
+      "clusters": [
+        "Lawine",
+        "Schnee",
+        "Skitour"
+      ]
     },
     {
       "id": "LWD_BAYERN",
@@ -112,7 +173,15 @@
       "endpoint": "https://static.de-by.lawinen-warnung.eu/bulletins/latest/DE-BY_de_CAAMLv6.json",
       "documentation": "https://lawinenwarndienst.bayern.de/presse/",
       "contains": "Gefahrenstufe, Lawinenprobleme, Höhen, Exposition, Schneedecke, Tendenz",
-      "limits": "CC BY 4.0; bei Ausfall oder fehlender Gültigkeit nicht als aktuell ausgeben"
+      "limits": "CC BY 4.0; bei Ausfall oder fehlender Gültigkeit nicht als aktuell ausgeben",
+      "bulletin_pages": {
+        "DE-Bayern": "https://lawinenwarndienst.bayern.de/"
+      },
+      "clusters": [
+        "Lawine",
+        "Schnee",
+        "Skitour"
+      ]
     },
     {
       "id": "AINEVA_PIEMONTE",
@@ -125,7 +194,12 @@
       "endpoint": "https://bollettini.aineva.it/albina_files/latest/IT-21_de_CAAMLv6.json",
       "documentation": "https://bollettini.aineva.it/more/open-data",
       "contains": "Gefahrenstufen, Höhen, Expositionen, Probleme und Bulletintext",
-      "limits": "AINEVA stellt Dateien je Region bereit; Rechte prüfen"
+      "limits": "AINEVA stellt Dateien je Region bereit; Rechte prüfen",
+      "clusters": [
+        "Lawine",
+        "Schnee",
+        "Skitour"
+      ]
     },
     {
       "id": "AINEVA_AOSTA",
@@ -138,7 +212,12 @@
       "endpoint": "https://bollettini.aineva.it/albina_files/latest/IT-23_de_CAAMLv6.json",
       "documentation": "https://bollettini.aineva.it/more/open-data",
       "contains": "Wie AINEVA Piemont",
-      "limits": "Gültigkeit, Regions-ID und Rechte prüfen"
+      "limits": "Gültigkeit, Regions-ID und Rechte prüfen",
+      "clusters": [
+        "Lawine",
+        "Schnee",
+        "Skitour"
+      ]
     },
     {
       "id": "AINEVA_LOMBARDIA",
@@ -151,7 +230,12 @@
       "endpoint": "https://bollettini.aineva.it/albina_files/latest/IT-25_de_CAAMLv6.json",
       "documentation": "https://bollettini.aineva.it/more/open-data",
       "contains": "Wie AINEVA Piemont",
-      "limits": "Gültigkeit, Regions-ID und Rechte prüfen"
+      "limits": "Gültigkeit, Regions-ID und Rechte prüfen",
+      "clusters": [
+        "Lawine",
+        "Schnee",
+        "Skitour"
+      ]
     },
     {
       "id": "AINEVA_VENETO",
@@ -164,7 +248,12 @@
       "endpoint": "https://bollettini.aineva.it/albina_files/latest/IT-34_de_CAAMLv6.json",
       "documentation": "https://bollettini.aineva.it/more/open-data",
       "contains": "Wie AINEVA Piemont",
-      "limits": "Gültigkeit, Regions-ID und Rechte prüfen"
+      "limits": "Gültigkeit, Regions-ID und Rechte prüfen",
+      "clusters": [
+        "Lawine",
+        "Schnee",
+        "Skitour"
+      ]
     },
     {
       "id": "AINEVA_FVG",
@@ -177,7 +266,12 @@
       "endpoint": "https://bollettini.aineva.it/albina_files/latest/IT-36_de_CAAMLv6.json",
       "documentation": "https://bollettini.aineva.it/more/open-data",
       "contains": "Wie AINEVA Piemont",
-      "limits": "Gültigkeit, Regions-ID und Rechte prüfen"
+      "limits": "Gültigkeit, Regions-ID und Rechte prüfen",
+      "clusters": [
+        "Lawine",
+        "Schnee",
+        "Skitour"
+      ]
     },
     {
       "id": "MF_BERA",
@@ -190,7 +284,16 @@
       "endpoint": "https://portail-api.meteofrance.fr/web/fr/api/DonneesPubliquesBRA",
       "documentation": "https://www.data.gouv.fr/dataservices/api-bulletin-avalanche",
       "contains": "Massif-Bulletins als XML und PDF, Gefahrenstufen, Höhen/Exposition, Beschreibung von Schnee und Lawinen",
-      "limits": "Registrierung und Berechtigungen nötig; laut Portal 100 req/min; nicht getestet; Web-Fallback MF_MONTAGNE"
+      "limits": "Registrierung und Berechtigungen nötig; laut Portal 100 req/min; nicht getestet; Web-Fallback MF_MONTAGNE",
+      "bulletin_pages": {
+        "Alpes du Nord": "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche",
+        "Alpes du Sud": "https://meteofrance.com/meteo-montagne/alpes-du-sud/risques-avalanche"
+      },
+      "clusters": [
+        "Lawine",
+        "Schnee",
+        "Skitour"
+      ]
     },
     {
       "id": "ARSO_LWD",
@@ -203,7 +306,15 @@
       "endpoint": "https://meteo.arso.gov.si/uploads/probase/www/avalanche/text/sl/bulletin.html",
       "documentation": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/guidelines/",
       "contains": "Lawinenstufe, kritische Hänge/Höhe/Zeit, Problem und Text",
-      "limits": "Slovenisch; Ausgabe nicht zwangsläufig täglich, Datum prüfen; CAAML-API nicht verifiziert"
+      "limits": "Slovenisch; Ausgabe nicht zwangsläufig täglich, Datum prüfen; CAAML-API nicht verifiziert Der ältere HTML-Endpunkt verweist auf die aktuelle Seite unter bulletin_pages.SI.",
+      "bulletin_pages": {
+        "SI": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/"
+      },
+      "clusters": [
+        "Lawine",
+        "Schnee",
+        "Skitour"
+      ]
     },
     {
       "id": "EAWS",
@@ -216,7 +327,12 @@
       "endpoint": "https://www.avalanches.org/",
       "documentation": "https://www.avalanches.org/standards/avalanche-problems/",
       "contains": "Offizielle Definitionen der Lawinenskala, Lawinenprobleme und Informationspyramide; Verweis auf nationale Dienste",
-      "limits": "Keine Ersatzquelle für den gültigen regionalen Bericht; GM nicht mit EAWS-Problemen gleichsetzen"
+      "limits": "Keine Ersatzquelle für den gültigen regionalen Bericht; GM nicht mit EAWS-Problemen gleichsetzen",
+      "clusters": [
+        "Lawine",
+        "Schnee",
+        "Skitour"
+      ]
     },
     {
       "id": "EAWS_REGIONS",
@@ -630,9 +746,41 @@
       "access": "Öffentlicher redaktioneller Bergwetterbericht",
       "verification": "WEB_DOKUMENTIERT",
       "endpoint": "https://www.alpenverein.de/bergwetter/alpen",
-      "documentation": "https://www.alpenverein.de/bergwetter/alpen",
-      "contains": "Ost-/Westalpen: Wetterentwicklung, Wind, Niederschlag, Wolken, Schneefall-/Nullgradgrenze und regionale Unterschiede je Bericht",
-      "limits": "Veröffentlichungsdatum prüfen; keine offene API verifiziert; als menschlich aufbereiteter Bericht, nicht unabhängiger Modelllauf"
+      "documentation": "https://www.alpenverein.de/artikel/bergwetter-infos-zu-den-regionsprognosen_226b6833-44cb-4aa6-942c-957e585a20fe",
+      "contains": "Gesamtalpenlage, Ost- und Westalpenberichte, Trend und Prognosezuverlässigkeit. Regionale 6-Stunden-Tabellen mit Temperatur nach Höhe, Sonne, Nebel, Niederschlag, Neuschnee, Schneefall- und Frostgrenze, Wind, Böen und Gewitterrisiko.",
+      "limits": "Ausgabezeit und Zieldatum je Abschnitt prüfen. Maßstab aus der Überschrift übernehmen. Ein Ost- oder Westalpentrend auf einer Regionsseite gilt für den Großraum. Regionale Prognosewerte sind keine Stationsmessungen. DAV und GeoSphere bei identischer Ausgabe als eine Quelle behandeln. Keine offene API verifiziert. Die redaktionelle Prognose ist kein unabhängiger Modelllauf.",
+      "clusters": [
+        "Meteorologie"
+      ],
+      "author": "GeoSphere Austria, Regionalstelle Innsbruck",
+      "index": "https://www.alpenverein.de/bergwetter",
+      "regions": {
+        "Allgäuer und Bayerische Alpen West, Österreich Nord": "https://www.alpenverein.de/bergwetter/alpen/allgauer-und-bayerische-alpen-west-osterreich-nord",
+        "Bayerische Alpen Ost, Österreich Nord": "https://www.alpenverein.de/bergwetter/alpen/bayerische-alpen-ost-osterreich-nord",
+        "Bündner und Ötztaler Alpen Nord, Silvretta, Stubaier Alpen": "https://www.alpenverein.de/bergwetter/alpen/bundner-und-otztaler-alpen-nord-silvretta-stubaier-alpen",
+        "Zillertaler Alpen, Hohe Tauern": "https://www.alpenverein.de/bergwetter/alpen/zillertaler-alpen-hohe-tauern",
+        "Dolomiten Nord, Sarntaler Alpen": "https://www.alpenverein.de/bergwetter/alpen/dolomiten-nord-sarntaler-alpen",
+        "Ötztaler Alpen Süd, Ortler, Livigno-Alpen": "https://www.alpenverein.de/bergwetter/alpen/otztaler-alpen-sud-ortler-livigno-alpen",
+        "Gardasee, Dolomiten Süd, Bergamasker Alpen": "https://www.alpenverein.de/bergwetter/alpen/gardasee-dolomiten-sud-bergamasker-alpen",
+        "Berner Alpen, Glarner Alpen, Schweizer Voralpen": "https://www.alpenverein.de/bergwetter/alpen/berner-alpen-glarner-alpen-schweizer-voralpen",
+        "Aosta, Walliser Alpen, Tessin": "https://www.alpenverein.de/bergwetter/alpen/aosta-walliser-alpen-tessin",
+        "Karnische und Julische Alpen, Karawanken": "https://www.alpenverein.de/bergwetter/alpen/karnische-und-julische-alpen-karawanken",
+        "Niedere Tauern, Nockberge": "https://www.alpenverein.de/bergwetter/alpen/niedere-tauern-nockberge",
+        "Pyhrn bis Wienerwald": "https://www.alpenverein.de/bergwetter/alpen/pyhrn-bis-wienerwald",
+        "Mont-Blanc-Massiv, Savoyen": "https://www.alpenverein.de/bergwetter/alpen/mont-blanc-massiv-savoyen",
+        "Italienische Seealpen, Ligurische und Cottische Alpen": "https://www.alpenverein.de/bergwetter/alpen/italienische-seealpen-ligurische-und-cottische-alpen",
+        "Dauphiné, Vanoise": "https://www.alpenverein.de/bergwetter/alpen/dauphine-vanoise",
+        "Französische Seealpen, Provenzialische Alpen": "https://www.alpenverein.de/bergwetter/alpen/franzosische-seealpen-provenzialische-alpen",
+        "Steirisches Randgebirge, Kärntnerisch-Slowenische Alpen": "https://www.alpenverein.de/bergwetter/alpen/steirisches-randgebirge-karntnerisch-slowenische-alpen"
+      },
+      "bodenanalyse": {
+        "url": "https://deav-bergwetter-as-prod.azurewebsites.net/static/bodenanalyse_1024px.png",
+        "hinweis": "Originalkarte von GeoSphere Austria mit Fronten und Isobaren. Analysezeit in UTC aus der Bildlegende ablesen. Bei Einbindung vollständiges Bild mit Zeitstempel und Urheberangabe belassen."
+      },
+      "pdf": {
+        "Ostalpen": "https://deav-bergwetter-as-prod.azurewebsites.net/static/avwetter_OSTALPEN.pdf",
+        "Westalpen": "https://deav-bergwetter-as-prod.azurewebsites.net/static/avwetter_WESTALPEN.pdf"
+      }
     },
     {
       "id": "OeAV_BERGWETTER",
@@ -1075,6 +1223,60 @@
       "documentation": "https://ausbildung.alpenverein.de/coursedetails.aspx?cnmd=S01045&courseno=2026-B316&id=10001013",
       "contains": "Problembezogene Einzugsräume und Entscheidungsstruktur",
       "limits": "Die Kursbeschreibung nennt den Analyser. Die Checkliste ist kein Beleg für dessen vollständige Detailfassung."
+    },
+    {
+      "id": "DAV_LAWINEN",
+      "category": "Lawine",
+      "region": "Alpenraum",
+      "priority": "P2",
+      "provider": "Deutscher Alpenverein",
+      "access": "Web",
+      "verification": "WEB_DOKUMENTIERT",
+      "endpoint": "https://www.alpenverein.de/artikel/lawinenlagebericht_af4dc83e-8ff8-4845-be70-d430ae64d867",
+      "documentation": "https://www.alpenverein.de/artikel/lawinenlagebericht_af4dc83e-8ff8-4845-be70-d430ae64d867",
+      "contains": "Verzeichnis der Lawinenwarndienste nach Ländern und Regionen.",
+      "limits": "Nur zur Orientierung. Für die Gefahrenstufe das zuständige Originalbulletin öffnen.",
+      "clusters": [
+        "Lawine",
+        "Schnee",
+        "Skitour"
+      ]
+    },
+    {
+      "id": "AT_LAWINEN",
+      "category": "Lawine",
+      "region": "AT",
+      "priority": "P2",
+      "provider": "Lawinen.at",
+      "access": "Web",
+      "verification": "WEB_DOKUMENTIERT",
+      "endpoint": "https://lawinen.at/",
+      "documentation": "https://lawinen.at/",
+      "contains": "Österreichweite Gefahrenkarte und Zugang zu den Landesdiensten.",
+      "limits": "Warnregion, Höhe, Gültigkeit und Freitext im jeweiligen Originalbericht prüfen.",
+      "clusters": [
+        "Lawine",
+        "Schnee",
+        "Skitour"
+      ]
+    },
+    {
+      "id": "AINEVA_BULLETINS",
+      "category": "Lawine",
+      "region": "IT Piemont, Aostatal, Lombardei, Veneto, Friaul-Julisch Venetien",
+      "priority": "P2",
+      "provider": "AINEVA",
+      "access": "Web",
+      "verification": "WEB_DOKUMENTIERT",
+      "endpoint": "https://bollettini.aineva.it/bulletin/latest",
+      "documentation": "https://aineva.it/",
+      "contains": "Gemeinsame Kartenansicht der regionalen Lawinenberichte.",
+      "limits": "JavaScript kann erforderlich sein. Regionalen Bericht und Ausgabe prüfen. Gleicher Ursprung wie die jeweilige AINEVA-CAAML-Datei.",
+      "clusters": [
+        "Lawine",
+        "Schnee",
+        "Skitour"
+      ]
     }
   ],
   "region_routing": {
@@ -1086,7 +1288,8 @@
       "GSA_BERGWETTER",
       "GSA_SNOWGRID",
       "SKG_ATHM",
-      "SKITOURENGURU"
+      "SKITOURENGURU",
+      "AT_LAWINEN"
     ],
     "AT-Kaernten": [
       "LWD_EUREGIO",
@@ -1096,7 +1299,8 @@
       "GSA_BERGWETTER",
       "GSA_SNOWGRID",
       "SKG_ATHM",
-      "SKITOURENGURU"
+      "SKITOURENGURU",
+      "AT_LAWINEN"
     ],
     "AT-Salzburg": [
       "LWD_SALZBURG",
@@ -1105,7 +1309,8 @@
       "GSA_BERGWETTER",
       "GSA_SNOWGRID",
       "SKG_ATHM",
-      "SKITOURENGURU"
+      "SKITOURENGURU",
+      "AT_LAWINEN"
     ],
     "AT-Oberoesterreich": [
       "LWD_OBEROESTERREICH",
@@ -1114,7 +1319,8 @@
       "GSA_BERGWETTER",
       "GSA_SNOWGRID",
       "SKG_ATHM",
-      "SKITOURENGURU"
+      "SKITOURENGURU",
+      "AT_LAWINEN"
     ],
     "AT-Niederoesterreich": [
       "LWD_NIEDEROESTERREICH",
@@ -1123,7 +1329,8 @@
       "GSA_BERGWETTER",
       "GSA_SNOWGRID",
       "SKG_ATHM",
-      "SKITOURENGURU"
+      "SKITOURENGURU",
+      "AT_LAWINEN"
     ],
     "AT-Vorarlberg": [
       "LWD_VORARLBERG",
@@ -1132,7 +1339,8 @@
       "GSA_BERGWETTER",
       "GSA_SNOWGRID",
       "SKG_ATHM",
-      "SKITOURENGURU"
+      "SKITOURENGURU",
+      "AT_LAWINEN"
     ],
     "AT-Steiermark": [
       "LWD_STEIERMARK",
@@ -1141,7 +1349,8 @@
       "GSA_BERGWETTER",
       "GSA_SNOWGRID",
       "SKG_ATHM",
-      "SKITOURENGURU"
+      "SKITOURENGURU",
+      "AT_LAWINEN"
     ],
     "DE-Bayern": [
       "LWD_BAYERN",
@@ -1186,35 +1395,40 @@
       "ARPA_PIEMONTE",
       "PIEMONTE_WEATHER",
       "SKG_ATHM",
-      "SKITOURENGURU"
+      "SKITOURENGURU",
+      "AINEVA_BULLETINS"
     ],
     "IT-Aosta": [
       "AINEVA_AOSTA",
       "AOSTA_DATAVIEW",
       "AOSTA_HIGH_MOUNTAIN",
       "SKG_ATHM",
-      "SKITOURENGURU"
+      "SKITOURENGURU",
+      "AINEVA_BULLETINS"
     ],
     "IT-Lombardia": [
       "AINEVA_LOMBARDIA",
       "LOMBARDIA_SENSORS",
       "LOMBARDIA_WEATHER",
       "SKG_ATHM",
-      "SKITOURENGURU"
+      "SKITOURENGURU",
+      "AINEVA_BULLETINS"
     ],
     "IT-Veneto": [
       "AINEVA_VENETO",
       "VENETO_STATIONS",
       "VENETO_BERGWETTER",
       "SKG_ATHM",
-      "SKITOURENGURU"
+      "SKITOURENGURU",
+      "AINEVA_BULLETINS"
     ],
     "IT-Friuli": [
       "AINEVA_FVG",
       "FVG_PROTEZIONE",
       "FVG_MOUNTAIN",
       "SKG_ATHM",
-      "SKITOURENGURU"
+      "SKITOURENGURU",
+      "AINEVA_BULLETINS"
     ],
     "FR": [
       "MF_BERA",
@@ -1247,7 +1461,9 @@
       "FERATEL",
       "DEM_COPERNICUS",
       "SKG_ATHM",
-      "SKITOURENGURU"
+      "SKITOURENGURU",
+      "DAV_LAWINEN",
+      "EAWS"
     ]
   },
   "alpinemeteo": {

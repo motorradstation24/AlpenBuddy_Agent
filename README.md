@@ -1,5 +1,5 @@
 # AlpenBuddy Agent
-Privater Recherche-Workspace für VS Code mit Codex · V2.4 Phase 1 · Stand 30.12.2026
+Privater Recherche-Workspace für VS Code mit Codex · V2.41 · Stand 31.12.2026
 
 ## Start in drei Schritten
 1. ZIP vollständig entpacken. In VS Code den Ordner **AlpenBuddy_Agent** öffnen, in dem [AGENTS.md](AGENTS.md) liegt. Die Unterordner .agents und .codex müssen vorhanden sein.

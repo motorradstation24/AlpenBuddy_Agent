@@ -1,6 +1,6 @@
 # Von Messreihen zu einer überprüfbaren Einschätzung
 
-**Für die Tourenrecherche** · [Lawinen-Mantra und GKMR+M](../avalanche/dav_lawinenmantra.md), [Lawinenproblem-Analyser](../avalanche/lawinenproblem_analyser.md) und [Geländekarten ATHM, CAT und ATH](../avalanche/terrain_layers.md) je Schlüsselstelle anwenden. [Forschungsstand und Praxisfolgen](../research/lawinen_update.md) · [15 Prüffälle](../research/lawinen_prueffaelle.md)
+Bei möglicher Lawinenexposition je Schlüsselstelle den [Prüfweg für Lawinengelände](../avalanche/INDEX.md#pruefweg) anwenden.
 
 **D · Redaktionelles Vorgehen** Das Ziel ist eine räumlich und zeitlich begrenzte Aussage mit prüfbarer Begründung. [Quellen](../research/ski_sources.md) und [Datenbedarf](../research/ski_data_requirements.md) liefern die Grundlage.
 

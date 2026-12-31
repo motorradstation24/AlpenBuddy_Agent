@@ -1,4 +1,7 @@
 # Fachprüfung – Eigenprüfung mit Gegenrechnung
+
+> Historischer Arbeitsstand. Für aktuelle fachliche Aussagen den [Facheinstieg](../INDEX.md) verwenden. Frühere Prüfergebnisse gelten nur für die damalige Fassung.
+
 Kein unabhängiger Prüfer eingesetzt. Erstlösungsdatei vor Schlüssel erzeugt; unverändert belassen (SHA-256 ab6b0f7614daff6b8895295678d2427d0d63f6925aa4d73a8b1e8931f2f834b2). Vergleich aller Fälle mit separatem Schlüssel. Numerische Gegenrechnung T07,T08,T12,T17,T32,T33 zusätzlich mit Python; andere elementare Rechnungen im Schlüssel. Keine Ausführung an lebenden Touren oder Prognosevalidierung.
 |Fälle|Ergebnis und Einschränkung|
 |---|---|

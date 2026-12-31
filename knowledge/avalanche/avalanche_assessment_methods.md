@@ -1,6 +1,6 @@
 # Entscheidungsstrategien im Vergleich
 
-**Für die Tourenrecherche** · [Lawinen-Mantra und GKMR+M](dav_lawinenmantra.md), [Lawinenproblem-Analyser](lawinenproblem_analyser.md) und [Geländekarten ATHM, CAT und ATH](terrain_layers.md) je Schlüsselstelle anwenden. [Forschungsstand und Praxisfolgen](../research/lawinen_update.md) · [15 Prüffälle](../research/lawinen_prueffaelle.md)
+Bei möglicher Lawinenexposition je Schlüsselstelle den [Prüfweg für Lawinengelände](INDEX.md#pruefweg) anwenden.
 
 **B · S6 A1 A2 G4** Planungsrahmen, statistische Filter, lokale Analyse und Handlungsentscheidung beantworten verschiedene Fragen. Ihnen gemeinsam sind oft der amtliche Bericht und dasselbe Gelände. Für jede konkrete Anwendung gilt die vollständige Originalfassung der gewählten Methode. Die Übersicht dient der Einordnung und enthält keine selbst gebaute Freigaberegel.
 

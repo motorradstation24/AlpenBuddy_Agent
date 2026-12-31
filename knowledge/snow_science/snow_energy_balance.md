@@ -1,5 +1,7 @@
 # Energiebilanz am Hang
 
+<a id="bilanz"></a>
+
 ## Bilanzraum und Vorzeichen
 
 **A · P2 G10** Alle Flüsse positiv **in** die betrachtete Schneesäule, in W m⁻². Eine nützliche Bilanz für eine ebene Bezugsfläche ist
@@ -7,6 +9,12 @@
 **Q = (1 − α) K↓ + ε (L↓ − σ Tₛ⁴) + H + LE + QRegen + QBoden.**
 
 Tₛ in Kelvin, σ ≈ 5,67 × 10⁻⁸ W m⁻² K⁻⁴. K und L stehen für kurz- und langwellige Strahlung, α für Breitbandalbedo, ε für den langwelligen Emissionsgrad. Graue, opake Oberfläche angenommen. Wenn auf- und abwärts gerichtete Komponenten gemessen sind, ihre Differenzen verwenden und die Reflexion nicht nochmals abziehen. Ein Oberflächenmodell ersetzt den Bodenfluss durch den Leitungsfluss zur darunterliegenden Schicht und trennt eindringende Kurzwelleneinstrahlung ab. Interne Wärmeleitung darf in der Gesamtbilanz nicht doppelt auftauchen.
+
+**Langwelliges Rechenbeispiel.** L↓ bezeichnet die gesamte einfallende langwellige Strahlung. Bei einer opaken grauen Oberfläche ist L↑ = εσTₛ⁴ + (1 − ε)L↓. Die Differenz L↓ − L↑ ergibt den Term in der Bilanz. Wird bereits absorbierte Leistung geliefert, deren Emissionsgradfaktor nicht erneut anwenden. [Hock 2005, S. 374, langwellige Ausstrahlung](https://www.atmos.albany.edu/daes/atmclasses/atm551/OtherReadingMaterials/Hock_ProgPhysGeogr-2005.pdf#page=13).
+
+Für die Demonstrationswerte ε = 0,95, L↓ = 300 W/m² und Tₛ = 273,15 K ergibt sich L↑ ≈ 314,86 W/m² einschließlich 15 W/m² Reflexion. Langwellig netto sind es −14,86 W/m². Bei sonst +10 W/m² verliert die Oberfläche netto 4,86 W/m². Die Beispielwerte beschreiben keine reale Messstelle.
+
+**Materialbezug.** An einer Wand zählen die Flüsse senkrecht zur lokalen Fläche, die sichtbaren Himmels- und Geländeanteile und der Austausch mit der Unterlage. Für eine Hautbilanz nur die dort absorbierte Kurzwelleneinstrahlung ansetzen. Bei einem [fließenden Wasserfilm](../waterfall_ice/B.md) den Wärmetransport mit dem Wasser einbeziehen. Ein Temperaturverlauf allein liefert die Flüsse nicht. Bei Phasenwechsel kann die Temperatur nahezu gleich bleiben, während sich der Flüssigwasseranteil ändert.
 
 **A · P2 G10** Über die Zeit integriertes Q verändert die innere Energie einschließlich Phasenanteil. Bei Massenaustausch auch Enthalpie von Neuschnee, verwehtem Material und abfließendem Wasser konsistent behandeln. In einer ideal schon schmelzbereiten Säule wären 100 W m⁻² über drei Stunden 1,08 MJ m⁻², höchstens etwa 3,2 mm Schmelzwasser aus diesem Energiebeitrag bei Lf ≈ 334 kJ kg⁻¹. Das ergibt weder Einsinktiefe noch Zeitpunkt des Festigkeitsverlusts.
 

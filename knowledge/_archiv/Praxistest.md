@@ -1,5 +1,8 @@
 # Eigenversuch mit den zwölf Praxisfragen
 
+> Historischer Arbeitsstand. Für aktuelle fachliche Aussagen den [Facheinstieg](../INDEX.md) verwenden. Frühere Prüfergebnisse gelten nur für die damalige Fassung.
+
+
 Erstfassung vor Einsicht in beide Schlüssel. Alle Situationen sind fiktiv. Die Nachweise stehen im [Abgleich](Abgleich.md) und in den dort verlinkten Kapiteln.
 
 ## 1

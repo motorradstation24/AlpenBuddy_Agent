@@ -5,3 +5,7 @@
 - [Beobachtung und Prognose](../weather_interpretation/Stationen_Modelle.md)
 - [Kennwerte und Zeitverläufe](../weather_interpretation/Kennwerte.md)
 - [Quellen](../research/met_sources.md)
+
+[Wärmebilanz](../snow_science/snow_energy_balance.md#bilanz)
+
+[Alle Disziplinen](../INDEX.md) · [Fachbelege](../research/INDEX.md)

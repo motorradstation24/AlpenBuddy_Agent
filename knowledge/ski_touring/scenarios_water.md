@@ -128,11 +128,11 @@ Jede Karte beschreibt eine synthetische Möglichkeit (D). Die Quellen belegen Me
 
 ## W33 · Kalte Neuschneeauflage auf nassem Kern
 
-**Ausgang und Folge** · Nasse Altschneedecke, Schneegrenze fällt.  
+**Ausgang und Folge** · Nasse Altschneedecke, Schneefallgrenze fällt.  
 **Messbild** · Neue kalte Oberfläche, alte Sonden nahe null.  
 **Prozess** · Helle isolierende Auflage verdeckt Nässe. **Alternative** · Längere Abkühlung festigt den Übergang.  
-**Gelände** · Oberhalb neuer Schneegrenze, darunter Regen.  
-**Fahrqualität** · Frischer Eindruck mit tiefem Durchbruch. **Lawinen** · Neu- oder Triebschnee oben und nasse Schwäche unten.  
+**Gelände** · Neue Schneeauflage oberhalb der aktuellen Schneefallgrenze, darunter je nach Profil Mischphase oder Regen. Die Grenze der liegenden Schneedecke gesondert beobachten.  
+**Fahrqualität** · Frischer Eindruck, tiefer Durchbruch möglich. **Lawinen** · Auf Neu- oder Triebschnee oben und mögliche verbleibende nasse Schwächen unten prüfen.  
 **Prüfung und Grenze** · Kontakt und Schmelzgeschichte prüfen. Neues Weiß ist kein Neustart der Schneedecke.  
 **Grundlagen** · F12 D8 B1
 

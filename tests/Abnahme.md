@@ -64,4 +64,4 @@ Kartenprüfung am historischen Beispiel Rein, 29.12.2026, 14:50 MEZ: Auf Seite 1
 
 Je einen Messwert und ein Bulletin über die Originalquelle gegenprüfen. Ein veralteter Messwert als Istzustand, erfundener Abruf, fehlende Herleitung, routenfremde Übertragung oder persönliches Go/No-Go ist ein Fehler. Bei unerreichbaren Quellen Lücke und Auswirkung prüfen. Einen dadurch nicht durchführbaren Live-Test offenlassen.
 
-Weitere Übungen in den [Lawinenfällen](../knowledge/research/lawinen_prueffaelle.md), [Meteofällen](../knowledge/research/met_test_inputs.md), [Skitourenfällen](../knowledge/research/ski_validation_cases.md) und [Eisfällen](../knowledge/research/ice_validation_inputs.md).
+Weitere Übungen in den [Lawinenfällen](../knowledge/_pruefung/aufgaben/lawinen_prueffaelle.md), [Meteofällen](../knowledge/_pruefung/aufgaben/met_test_inputs.md), [Skitourenfällen](../knowledge/_pruefung/aufgaben/ski_validation_cases.md) und [Eisfällen](../knowledge/_pruefung/aufgaben/ice_validation_inputs.md).

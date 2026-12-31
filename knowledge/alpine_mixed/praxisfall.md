@@ -28,3 +28,7 @@ A erlaubt eine **plausiblere** Erwartung tiefer gefrorener *zuvor unbedeckter* P
 
 ### Variierter Befund
 B erhält ein aktuelles, eindeutig zur Linie gehörendes Nahprotokoll: unbedeckte Polster in der betrachteten Passage sind bis zur beobachtbaren Tiefe gefroren, benachbarte schneebedeckte Polster wurden nicht beobachtet. Damit wird die Beurteilung der **unbedeckten beobachteten** Polster günstiger und direkt belegt; die frühere allgemeine Vermutung aus B wird dort relativiert. Wurzelverankerung, Polster unter Schnee, Eisverbund, Zustieg und Nachmittagsverlauf bleiben offen. Wichtigster zusätzlicher Befund: aktuelle linienbezogene Nahbeobachtung der konkreten Graspassage einschließlich Frosttiefe und Untergrundzustand, nicht weiteres Talthermometer.
+
+### Zusatzvariante · wiederholte Schneeschübe
+
+Seit der Winddrehung fließt bei Böen Schnee über die Kante. Am Wandfuß ist wenig abgelagert. Die Schübe nehmen am vorgesehenen Stand die Sicht, der Rückzug liegt in derselben Rinne. Auch bei gefrorenem Gras und guter Eisauflage spricht diese konkrete Exposition gegen den Einstieg. Bei verdecktem Plateau ohne beobachtete Schübe wäre der Nachschub dagegen ungeklärt. [Spindrift und andere Abgänge](../avalanche/avalanche_terrain.md#schneeeintrag)

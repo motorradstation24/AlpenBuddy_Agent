@@ -19,7 +19,7 @@ Tₐ bezeichnet Lufttemperatur, Tₛ die Schneehaut, HS die Gesamtschneehöhe, H
 - [W08 · Föhn nach Schneefall](scenarios_storms.md#w08)
 - [W09 · Neuschnee auf glatter Kruste](scenarios_storms.md#w09)
 - [W10 · Anhaltender Schneefall ohne HS-Zuwachs](scenarios_storms.md#w10)
-- [W11 · Schneegrenze sinkt im Dauerniederschlag](scenarios_storms.md#w11)
+- [W11 · Schneefallgrenze sinkt im Dauerniederschlag](scenarios_storms.md#w11)
 
 ## Kälte und Schichtgedächtnis
 

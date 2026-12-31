@@ -21,11 +21,11 @@ Jede Karte beschreibt eine synthetische Möglichkeit (D). Die Quellen belegen Me
 ## W02 · Schneefall wird wärmer
 
 **Ausgang und Folge** · Lockere erste Lage, darüber zunehmend milder Schneefall.  
-**Messbild** · Tₐ steigt, Wasserzufuhr pro neuem Zentimeter wächst.  
-**Prozess** · Dichterer Schnee über leichter Lage fördert Brettbildung. **Alternative** · Wechsel zu Regen oder Windverdichtung statt rein thermischer Änderung.  
+**Messbild** · Tₐ steigt, das Wasseräquivalent je neuem Zentimeter wächst. Messintervalle und Setzung kontrollieren.  
+**Prozess** · Dichterer Deckschnee ist plausibel. **Alternativen** · Trockene Windverdichtung, Regen auf noch kalten Schnee mit möglichem Wiedergefrieren oder Wassertransport in eine bereits warme Decke.  
 **Gelände** · Höhenband um die Phasengrenze.  
-**Fahrqualität** · Schwerer Deckschnee, unten nass. **Lawinen** · Neuschneebrett oder tiefer Nassschnee.  
-**Prüfung und Grenze** · Phasenmeldung und zeitlich gestaffelte Dichteproben prüfen. HS enthält Setzung.  
+**Fahrqualität** · Dichterer Deckschnee kann das Drehen erschweren. Nässe unten bleibt offen. **Lawinen** · Bei zusammenhängender Auflage über einer Schwäche ein Neuschneebrett prüfen. Tiefe Nassschneeprobleme benötigen zusätzliche Hinweise auf Wassereintrag und Schichtzustand.  
+**Prüfung und Grenze** · Phasenmeldungen je Höhe, zeitgleiche Neuschneedichte, Kälteinhalt und lokale Hinweise auf Flüssigwasser samt Tiefe vergleichen. Ein einzelner Fließweg ist kein Flächennachweis. [Wasserwege](../snow_science/wet_snow.md) · [SLF](https://www.slf.ch/de/lawinenbulletin-und-schneesituation/wissen-zum-lawinenbulletin/typische-lawinenprobleme/nasse-lawinen/) · [Techel und Pielmeier](https://tc.copernicus.org/articles/5/405/2011/index.html)  
 **Grundlagen** · C16 E1 F13
 
 <a id="w03"></a>
@@ -126,13 +126,13 @@ Jede Karte beschreibt eine synthetische Möglichkeit (D). Die Quellen belegen Me
 
 <a id="w11"></a>
 
-## W11 · Schneegrenze sinkt im Dauerniederschlag
+## W11 · Schneefallgrenze sinkt im Dauerniederschlag
 
 **Ausgang und Folge** · Milde Talluft, kräftiger anhaltender Niederschlag.  
 **Messbild** · Tₐ im engen Tal sinkt, Übergang von Regen zu Schnee.  
 **Prozess** · Schmelzen entzieht Luft Energie. **Alternative** · Warmluftnachschub hält Phase flüssig.  
 **Gelände** · Enges abgeschirmtes Tal gegenüber durchlüfteter Flanke.  
-**Fahrqualität** · Schwerer Schnee über nasser Basis. **Lawinen** · Nässe unten und Neuschneelast darüber.  
+**Fahrqualität** · Feuchter Neuschnee ist möglich. **Lawinen** · Zusatzlast auf vorhandener Auflage prüfen. Eine nasse Basis setzt früheren Schneebestand und tatsächliche Benetzung voraus.  
 **Prüfung und Grenze** · Gestaffelte Phasenmeldungen einholen. Freie Nullgradgrenze entspricht nicht dem Talübergang.  
 **Grundlagen** · I1 G8 E1
 

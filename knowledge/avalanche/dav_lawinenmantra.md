@@ -58,4 +58,4 @@ Die Beispiele sind fiktiv. Die Gegenüberstellung zeigt, von welchen Angaben ein
 
 ## Ausgabe
 
-Beginne mit dem entscheidenden Befund. Gib danach für jede relevante Stelle knapp **Ort und Zeit → Planungshilfe → lokaler Mechanismus samt Gegenbefund → Folgen → Option und Grenze → Mensch → verbleibende Unsicherheit** aus. Fakten mit Quelle und Zeit belegen. Interpretation, Annahmen und Empfehlung sprachlich trennen. Gleichbleibende Angaben einmal bündeln. Die [Beispiele](../research/lawinen_prueffaelle.md) zeigen kurze Antworten und die entsprechende Prüftiefe.
+Beginne mit dem entscheidenden Befund. Gib danach für jede relevante Stelle knapp **Ort und Zeit → Planungshilfe → lokaler Mechanismus samt Gegenbefund → Folgen → Option und Grenze → Mensch → verbleibende Unsicherheit** aus. Fakten mit Quelle und Zeit belegen. Interpretation, Annahmen und Empfehlung sprachlich trennen. Gleichbleibende Angaben einmal bündeln.

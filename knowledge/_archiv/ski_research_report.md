@@ -1,12 +1,15 @@
 # AlpenBuddy · Schneekunde, Lawinen und Skitouren
 
+> Historischer Arbeitsstand. Für aktuelle fachliche Aussagen den [Facheinstieg](../INDEX.md) verwenden. Frühere Prüfergebnisse gelten nur für die damalige Fassung.
+
+
 **Eigenständige Fachrecherche · Grundstand 27. Dezember 2026 · Lawinen-Nachtrag 29. Dezember 2026**
 
 Die wichtigste Unterscheidung ist die zwischen **beobachteter Oberfläche, innerer Schneedecke und Gefährdung der Route**. Die drei können sich zugleich in verschiedene Richtungen entwickeln. Nach einer klaren Nacht kann ein Hang beispielsweise griffig auffirnen, während oberhalb des Rückwegs bereits spontane nasse Lawinen möglich sind. Jeder Abschnitt braucht deshalb eine eigene Beurteilung in allen drei Dimensionen.
 
 ## Ergänzung vom 29. Dezember
 
-[Lawinen-Mantra und GKMR+M](../avalanche/dav_lawinenmantra.md), [Lawinenproblem-Analyser](../avalanche/lawinenproblem_analyser.md) und [Geländekarten ATHM, CAT und ATH](../avalanche/terrain_layers.md). [Forschungsabgleich](lawinen_update.md) und [15 zusätzliche Prüffälle](lawinen_prueffaelle.md).
+[Lawinen-Mantra und GKMR+M](../avalanche/dav_lawinenmantra.md), [Lawinenproblem-Analyser](../avalanche/lawinenproblem_analyser.md) und [Geländekarten ATHM, CAT und ATH](../avalanche/terrain_layers.md). [Forschungsabgleich](../research/lawinen_update.md) und [15 zusätzliche Prüffälle](../_pruefung/aufgaben/lawinen_prueffaelle.md).
 
 ## Einstieg
 
@@ -16,9 +19,9 @@ Die wichtigste Unterscheidung ist die zwischen **beobachteter Oberfläche, inner
 | „Firnt der Hang auf, obwohl es keinen Luftfrost gab?“ | [Firn](../snow_science/firn.md) | [Energie](../snow_science/snow_energy_balance.md) und [Wasserwege](../snow_science/wet_snow.md) |
 | „Kann alter Schnee wieder pulvrig werden?“ | [Umwandlung](../snow_science/snow_metamorphism.md) | [Reif](../snow_science/surface_hoar.md) und [Kälteszenarien](../ski_touring/scenarios_cold.md) |
 | „Wie betrifft der Bericht die Route?“ | [Warnberichte mit Lesebeispiel](../avalanche/avalanche_bulletins.md) | [Gelände](../avalanche/avalanche_terrain.md) und [Lawinenkunde](../avalanche/INDEX.md) |
-| „Wie sind widersprüchliche Methoden zu bewerten?“ | [Methodenvergleich](../avalanche/avalanche_assessment_methods.md) | [Streitfragen und Forschungsbedarf](ski_research_gaps.md) |
-| „Welche Daten fehlen für eine Aussage?“ | [Anforderungsmatrix](ski_data_requirements.md) | [Belegstärke und Grenzen](../avalanche/uncertainty.md) |
-| „Wie prüfe ich die Schlussfolgerung?“ | [26 Prüffälle](ski_validation_cases.md) | [Quellenregister](ski_sources.md) |
+| „Wie sind widersprüchliche Methoden zu bewerten?“ | [Methodenvergleich](../avalanche/avalanche_assessment_methods.md) | [Streitfragen und Forschungsbedarf](../research/ski_research_gaps.md) |
+| „Welche Daten fehlen für eine Aussage?“ | [Anforderungsmatrix](../research/ski_data_requirements.md) | [Belegstärke und Grenzen](../avalanche/uncertainty.md) |
+| „Wie prüfe ich die Schlussfolgerung?“ | [26 Prüffälle](../_pruefung/aufgaben/ski_validation_cases.md) | [Quellenregister](../research/ski_sources.md) |
 
 ## Umfang und Arbeitsstand
 
@@ -29,7 +32,7 @@ Die wichtigste Unterscheidung ist die zwischen **beobachteter Oberfläche, inner
 | 3 · Lawinen | 11 Fachmodule plus Index zu Bruch, Problemen, Schichten, Warnung, Gelände, Methoden, Mensch und Unsicherheit | Europäische Grundlagen und regionale Unterschiede abgeglichen |
 | 4 · Skitouren | 6 Themenmodule, 4 Szenariokapitel und Index | [44 Wettersequenzen](../ski_touring/weather_scenarios.md) mit Gegenhypothese und Überprüfung |
 | 5 · Forschung | Bericht, Quellen, Datenbedarf, offene Fragen und Prüffälle | 22 Anforderungszeilen, 10 dokumentgestützte Aufgaben und 16 synthetische Fälle sowie 15 neue Fälle im Nachtrag |
-| 6 · Fachanleitungen | [Schneekunde](../../.agents/skills/snow-science/SKILL.md), [Lawinen](../../.agents/skills/avalanche/SKILL.md) und [Skitouren](../../.agents/skills/ski-touring/SKILL.md) | Drei eigenständig lesbare Markdown-Dateien ohne Installation |
+| 6 · Fachanleitungen | Schneekunde (externer Verweis aus dem Altbestand, außerhalb der Sammlung), Lawinen (externer Verweis aus dem Altbestand, außerhalb der Sammlung) und Skitouren (externer Verweis aus dem Altbestand, außerhalb der Sammlung) | Drei eigenständig lesbare Markdown-Dateien ohne Installation |
 
 Die Sammlung enthält insgesamt **45 Markdown-Dateien und eine JSON-Datei**. Für eine Einzelfrage genügt meist ein Themenmodul mit dem passenden Szenario. Weitere Kapitel erst bei tatsächlichem Anschlussbedarf hinzunehmen.
 
@@ -58,8 +61,8 @@ Der wichtigste offene Nachweis ist eine unabhängige Prüfung unter realen Bedin
 
 - **Fachlicher Gegencheck** · Schwellenwerte von bloßen Rechenbeispielen getrennt, zeitliche und räumliche Gegenbeispiele ergänzt, Testbefund gegenüber Kartenklasse sowie Auslöser gegenüber Folge präzisiert. Der Eigenreview ersetzt keine unabhängige Fachbegutachtung.
 - **Dokumentprüfung** · Relative Verweise, Szenario- und Fallnummern, Quellenkennungen, Tabellen und die drei Anleitungen auf Konsistenz geprüft. Externe Fundstellen sind nach dem Abruf veränderlich.
-- **Aktualisierung** · Vor der nächsten Wintersaison die Warnstandards, regionalen Veröffentlichungszyklen, Ausbildungen, Modellversionen und Zugangskonditionen erneut prüfen. Neue Fälle mit getrenntem Vorwissen und Ausgang dokumentieren. Weitere Lehrwerke über die [Aufnahmekriterien](ski_research_gaps.md) ergänzen.
+- **Aktualisierung** · Vor der nächsten Wintersaison die Warnstandards, regionalen Veröffentlichungszyklen, Ausbildungen, Modellversionen und Zugangskonditionen erneut prüfen. Neue Fälle mit getrenntem Vorwissen und Ausgang dokumentieren. Weitere Lehrwerke über die [Aufnahmekriterien](../research/ski_research_gaps.md) ergänzen.
 
 ---
 
-**Quellen dieses Kapitels** · [A3](ski_sources.md#a3) · [A7](ski_sources.md#a7) · [A12](ski_sources.md#a12) · [A16](ski_sources.md#a16) · [C11](ski_sources.md#c11) · [C13](ski_sources.md#c13) · [C15](ski_sources.md#c15) · [C18](ski_sources.md#c18) · [D7](ski_sources.md#d7) · [D18](ski_sources.md#d18) · [F1](ski_sources.md#f1) · [F8](ski_sources.md#f8) · [F13](ski_sources.md#f13) · [G2](ski_sources.md#g2) · [G3](ski_sources.md#g3) · [G10](ski_sources.md#g10) · [I6](ski_sources.md#i6) · [I7](ski_sources.md#i7) · [I11](ski_sources.md#i11) · [K3](ski_sources.md#k3) · [K4](ski_sources.md#k4) · [K5](ski_sources.md#k5) · [K8](ski_sources.md#k8) · [P2](ski_sources.md#p2) · [S4](ski_sources.md#s4) · [S6](ski_sources.md#s6)
+**Quellen dieses Kapitels** · [A3](../research/ski_sources.md#a3) · [A7](../research/ski_sources.md#a7) · [A12](../research/ski_sources.md#a12) · [A16](../research/ski_sources.md#a16) · [C11](../research/ski_sources.md#c11) · [C13](../research/ski_sources.md#c13) · [C15](../research/ski_sources.md#c15) · [C18](../research/ski_sources.md#c18) · [D7](../research/ski_sources.md#d7) · [D18](../research/ski_sources.md#d18) · [F1](../research/ski_sources.md#f1) · [F8](../research/ski_sources.md#f8) · [F13](../research/ski_sources.md#f13) · [G2](../research/ski_sources.md#g2) · [G3](../research/ski_sources.md#g3) · [G10](../research/ski_sources.md#g10) · [I6](../research/ski_sources.md#i6) · [I7](../research/ski_sources.md#i7) · [I11](../research/ski_sources.md#i11) · [K3](../research/ski_sources.md#k3) · [K4](../research/ski_sources.md#k4) · [K5](../research/ski_sources.md#k5) · [K8](../research/ski_sources.md#k8) · [P2](../research/ski_sources.md#p2) · [S4](../research/ski_sources.md#s4) · [S6](../research/ski_sources.md#s6)

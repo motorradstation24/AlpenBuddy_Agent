@@ -1,6 +1,6 @@
 # Mensch, Gruppe und technische Entscheidungshilfen
 
-**Für die Tourenrecherche** · [Lawinen-Mantra und GKMR+M](dav_lawinenmantra.md), [Lawinenproblem-Analyser](lawinenproblem_analyser.md) und [Geländekarten ATHM, CAT und ATH](terrain_layers.md) je Schlüsselstelle anwenden. [Forschungsstand und Praxisfolgen](../research/lawinen_update.md) · [15 Prüffälle](../research/lawinen_prueffaelle.md)
+Bei möglicher Lawinenexposition je Schlüsselstelle den [Prüfweg für Lawinengelände](INDEX.md#pruefweg) anwenden.
 
 **C · A9 G7** Unfallrekonstruktionen und Gruppenbefragungen liefern Hinweise auf wiederkehrende Entscheidungsmuster. Sie erlauben keine Diagnose der Motive einer einzelnen Gruppe. Auch das Ausbleiben eines Unfalls ist ein schwaches Lernsignal, weil die gleiche Fehlentscheidung häufig folgenlos bleiben kann.
 

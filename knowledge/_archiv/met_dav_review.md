@@ -1,4 +1,7 @@
 # DAV-Abgleich: beide bereitgestellten Unterlagen
+
+> Historischer Arbeitsstand. Für aktuelle fachliche Aussagen den [Facheinstieg](../INDEX.md) verwenden. Frühere Prüfergebnisse gelten nur für die damalige Fassung.
+
 MET-01: 51 PDF-Seiten, gedruckte Seiten 1–51 entsprechen PDF-Position; keine zusätzlichen Vorsatzseiten. Text aller Seiten extrahiert, Seitenübersichten inklusive Zeichnungen, Wetterkarten und Fotos visuell geprüft. MET-02: alle 68 Folien als XML-Text ausgelesen; 72 Rasterbilder in Medienkontaktbögen angesehen (Karten, Wolkenfotos, Föhnprofil, Strahlungsgrafik, Wintereinbruch). 3 EMF-Grafiken ohne Renderer nicht zuverlässig lesbar. Keine lauffähige Präsentationssoftware zur vollständigen Darstellung von Folienlayout, Animationen und Bildfolge. F.67 interaktiver Start der Wintereinbruch-Bildserie nicht abspielbar, einzelne eingebettete Schneefotos sichtbar; F.68 externe Links nicht überprüft; F.20–23 Kartenbeschriftung teils klein; image22.png einzeln in Originalauflösung geöffnet und Datierung GFS 19.10.2007 12 GMT bestätigbar. Die PPSX nennt Claudia Röger, Folie 68, im Auftrag des DAV. 
 |Materialumfang|Abgleich/Weiterverwendung|
 |---|---|

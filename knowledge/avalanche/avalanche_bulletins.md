@@ -38,6 +38,20 @@ Die Matrix unterstützt die Warnenden. Sie beruht auch auf Expertenurteilen und 
 
 **B/D · S1 E3 B8 A13 S6** Diese Schritte sind ein redaktionelles Prüfverfahren. Ein auffälliger neuer lokaler Befund kann eine defensivere Entscheidung verlangen. Der amtliche Wortlaut bleibt dabei unverändert.
 
+<a id="saison"></a>
+
+### Saisonbetrieb und fehlende Warninformation
+
+| Befund | Konsequenz für die Recherche |
+|---|---|
+| Für die Saison ist keine regelmäßige Ausgabe vorgesehen | Den Modus des zuständigen Dienstes und das Datum der letzten Information nennen. Schnee-, Wind-, Regen- und Wärmeverlauf, Altbestand und lokale Beobachtungen gezielt prüfen. |
+| Sommerausgabe vorhanden, Teilraum nicht detailliert beschrieben | Gültigkeit und räumliche Abdeckung im Original prüfen. Beim SLF werden Bereiche geringer Gefahr teils nicht beschrieben. Aus einer Auslassung keine Stufe vergeben. |
+| Ausgabe erwartet, Zugriff fehlgeschlagen | Abruflücke kennzeichnen, amtliche Alternativdarstellung oder Revision suchen. Das Fehlen einer Meldung ist nicht belegt. |
+| Bericht abgelaufen oder Zieltag noch nicht abgedeckt | Frühere Ausgabe als Vorgeschichte behandeln. Keine Stufe verlängern. Nächsten Aktualisierungszeitpunkt nennen, wenn bekannt. |
+| Örtlicher Neuschnee oder Verfrachtung trotz fehlender regionaler Meldung | Lieferflächen oberhalb des Weges, Rinnen und Ausläufe weiter prüfen. Auch ein schneefreier Zustieg kann betroffen sein. |
+
+[SLF, Sommer und Herbst](https://www.slf.ch/de/lawinenbulletin-und-schneesituation/wissen-zum-lawinenbulletin/ausgabezeit-und-gueltigkeit/) beschreibt die Schweizer Publikationspraxis und die Grenze bei lokalen Schneefällen. In anderen Regionen jeweils den zuständigen Dienst prüfen. Ohne gültige Warninformation im betroffenen Lawinengelände bleibt die positive Empfehlung gemäß [Aussagegrenzen](uncertainty.md) gesperrt. Unabhängige Teilbefunde dürfen berichtet werden.
+
 ## Aktueller Forschungsbefund zur Matrix
 
 **A · K4** Techel et al. untersuchten die ersten drei Anwendungswinter bei 26 europäischen Warndiensten. Für die meisten Kombinationen ergab sich überwiegend eine einheitliche Zuordnung. Übergänge zwischen Nachbarstufen traten besonders bei schlechter Stabilität, einigen Stellen und Größe 2 sowie sehr schlechter Stabilität, einigen Stellen und Größe 3 auf. Die Stabilitätsbeurteilung für nasse und gleitende Lawinen war uneinheitlicher als für trockene Probleme. Das ist ein Befund zur Anwendung der Matrix. Er belegt weder die Fehlerquote einer konkreten Prognose noch eine Regel zur Korrektur fremder Bulletins.

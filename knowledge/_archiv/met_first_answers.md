@@ -1,4 +1,7 @@
 # Erstlösungen – vor Erstellung des Schlüssels festgehalten
+
+> Historischer Arbeitsstand. Für aktuelle fachliche Aussagen den [Facheinstieg](../INDEX.md) verwenden. Frühere Prüfergebnisse gelten nur für die damalige Fassung.
+
 Eigenantworten auf Basis der Module, keine unabhängige Ausführung oder Modellvalidierung. 
 |ID|Antwort|
 |---|---|

@@ -1,8 +1,10 @@
 # Firn und Auffirnen · vom gefrorenen Deckel zum Verlust der Tragfähigkeit
 
+<a id="begriff"></a>
+
 ## 1 · Zuerst den gemeinten Zustand klären
 
-**B · I5 F10 C10** Im glaziologischen Sprachgebrauch hat Firn mindestens eine Ablationsperiode überdauert. Bei einer Skitour bezeichnet „Firn“ häufig großkörnigen Schmelzschnee, dessen oberste Schicht auf einer noch tragenden Unterlage weich geworden ist. Im Folgenden ist diese fahrtechnische Bedeutung gemeint. Eine dünne, erstmals aufweichende Regenkruste kann sich kurz ähnlich fahren, besitzt aber eine andere Vorgeschichte und oft wenig Reserve.
+**B · I5 F10 C10** Glaziologisch bezeichnet Firn nach einer verbreiteten Konvention Schnee, der mindestens eine Ablationsperiode überdauert hat. Das [NSIDC](https://nsidc.org/learn/cryosphere-glossary/firn) nennt dagegen mehr als ein Jahr sowie Merkmale von Kornbindung und Dichte. Die Zeitkriterien sind nicht deckungsgleich. Keines beweist Tragfähigkeit. Bei einer Skitour bezeichnet „Firn“ häufig großkörnigen Schmelzschnee, dessen oberste Schicht auf einer noch tragenden Unterlage weich geworden ist. Im Folgenden ist diese fahrtechnische Bedeutung gemeint. Eine dünne, erstmals aufweichende Regenkruste kann sich kurz ähnlich fahren, besitzt aber eine andere Vorgeschichte und oft wenig Reserve.
 
 Eine belastbare Beschreibung nennt vier getrennte Größen.
 

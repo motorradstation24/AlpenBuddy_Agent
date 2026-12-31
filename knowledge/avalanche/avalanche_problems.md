@@ -1,6 +1,6 @@
 # Lawinenprobleme als getrennte Prozessketten
 
-**Für die Tourenrecherche** · [Lawinen-Mantra und GKMR+M](dav_lawinenmantra.md), [Lawinenproblem-Analyser](lawinenproblem_analyser.md) und [Geländekarten ATHM, CAT und ATH](terrain_layers.md) je Schlüsselstelle anwenden. [Forschungsstand und Praxisfolgen](../research/lawinen_update.md) · [15 Prüffälle](../research/lawinen_prueffaelle.md)
+Bei möglicher Lawinenexposition je Schlüsselstelle den [Prüfweg für Lawinengelände](INDEX.md#pruefweg) anwenden.
 
 **B · E1 E2 B7** Die Zeiträume unten beschreiben typische Verläufe. Neues Wetter, die Unterlage und räumliche Unterschiede verändern die Dauer. Kein Problem endet allein durch Zeitablauf. Alarmzeichen werden von einem sicheren Standort aus erfasst. Zur Prüfung wird kein verdächtiger Hang betreten.
 
@@ -8,7 +8,7 @@
 
 **B · E1 G6 F14 C16 F13** Die Zunahme von Last kann die Festigkeitsentwicklung überholen. Brüche sind innerhalb des Ereignisses, an der alten Oberfläche oder knapp darunter möglich. Ungebundener Schnee kann punktförmig abgehen. Schneefall mit steigender Temperatur oder Wind kann eine dichtere Schicht über lockerem Schnee erzeugen. Auch bei fallender Temperatur bleiben die ältere Grenzfläche und Zusatzlast relevant.
 
-- **Wo und wann** · Im Niederschlagsgebiet oft verbreitet, je nach Schneegrenze und Staueffekt stark höhenabhängig. Graupel kann sich unter Steilstufen sammeln. Während des Schneefalls und oft in den Folgetagen.
+- **Wo und wann** · Im Niederschlagsgebiet oft verbreitet, je nach Schneefallgrenze und Staueffekt stark höhenabhängig. Graupel kann sich unter Steilstufen sammeln. Während des Schneefalls und oft in den Folgetagen.
 - **Hinweise** · Intensität, Dauer, Wasseräquivalent, HN mit Intervall, Wind und Altoberfläche zusammen betrachten. Natürliche Abgänge, frische Risse und schnelle Auflast ernst nehmen. HS-Zuwachs unterschätzt bei Setzung die Zufuhr.
 - **Prüfung und Konsequenz** · Art und Bindung der Neuauflage sowie den Kontakt zur Unterlage regional abgleichen. Steile Hänge und deren Ausläufe bei aktiver Belastung vermeiden. Bei langlebiger Unterlage den Altschneeverdacht weiterführen. Keine pauschale kritische Neuschneemenge.
 

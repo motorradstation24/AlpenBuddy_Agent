@@ -1,6 +1,6 @@
 # Gelände lesen, auch außerhalb der Spur
 
-**Für die Tourenrecherche** · [Lawinen-Mantra und GKMR+M](dav_lawinenmantra.md), [Lawinenproblem-Analyser](lawinenproblem_analyser.md) und [Geländekarten ATHM, CAT und ATH](terrain_layers.md) je Schlüsselstelle anwenden. [Forschungsstand und Praxisfolgen](../research/lawinen_update.md) · [15 Prüffälle](../research/lawinen_prueffaelle.md)
+Bei möglicher Lawinenexposition je Schlüsselstelle den [Prüfweg für Lawinengelände](INDEX.md#pruefweg) anwenden.
 
 **B · S6 B2 B14 E1 C18** Drei Flächen getrennt betrachten. Wo könnte die Lawine beginnen? Wo kann ein Bruch ausgelöst werden und wohin kann er weiterlaufen? Wo geraten Menschen in Bahn oder Ablagerung? Die steilste Stelle der Spur beantwortet keine dieser Fragen vollständig.
 
@@ -27,6 +27,26 @@
 **D · Arbeitsweise** Relief in Falllinie oberhalb und seitlich bis zu plausiblen Trennrücken verfolgen. Zusammenhängende Flanken, mögliche Quellhänge, Lawinenbahnen, Bündelung und Auslauf anhand Gelände, Karten und dokumentierter Ereignisse skizzieren. Auch Einfahrten anderer Gruppen erfassen. Fehlt die Sicht auf die Fortsetzung, bleibt die Reichweite offen. Ein starres Distanzband und ein pauschaler Auslaufwinkel sind dafür ungeeignet.
 
 Höhenraster glätten kleine Kanten, Schneeverfrachtung verändert das Relief, ein Sommermodell enthält keine heutige Wächte. Die Exposition einer beinahe ebenen Zelle ist numerisch instabil. Spurfehler und Höhenunsicherheit können die zugeordnete Flanke ändern. Ein historisch beobachteter Auslauf ist ein positiver Befund, die bisherige äußere Linie keine sichere Maximalgrenze. Varianten erneut vom Anriss bis zum Sammelplatz prüfen.
+
+<a id="schneeeintrag"></a>
+
+## Schneeeintrag in Steilwänden und Rinnen
+
+**Leitfrage.** Was gelangt während Zustieg, Kletterzeit, Warten und Rückzug von oben in die Linie? Sichtbare Ablagerung und gerade durchströmende Schneemenge sind verschiedene Beobachtungen. Eine blank gefegte Rinne kann während einer Böe erneut getroffen werden.
+
+| Beobachtung | Möglicher Prozess | Entscheidende Gegenprüfung |
+|---|---|---|
+| Feiner Schnee rieselt oder schießt wiederholt über Kante und Steilstufe, teils im Böentakt | Spindrift aus verfügbarem Lockerschnee. Wind und Schwerkraft speisen den Strom, ein Trichter bündelt ihn. | Freie Lieferfläche, letzte Winddrehung, Nachschub, Schübe am tatsächlichen Stand und Ausweichmöglichkeiten prüfen. Momentane Ruhe im Wandfußfoto reicht nicht. |
+| Punktförmiger Beginn, hangabwärts breitere Bahn oder wachsende Masse | Lockerschneeabgang mit möglicher Mitnahme und Verschüttung | Seitliche Wände, Sprungstellen, Mulden und Personen am Fuß einbeziehen. |
+| Zusammenhängendes Paket über einer Schwäche, Risse oder flächiger Anriss | Zusätzliches Schneebrett möglich | Anrissgebiet, Windablagerung, Bruchausbreitung und Reichweite separat mit [Problem und Bulletin](avalanche_problems.md) beurteilen. |
+
+Die Prozesse können gleichzeitig auftreten. Es handelt sich um Beobachtungshilfen und keine zusätzlichen amtlichen Lawinenprobleme. Frischer Eintrag kann weiter unten gebunden abgelagert werden. Die lokale Schneehöhe allein beschreibt den Nachschub nicht.
+
+**Entscheidung je Aufenthaltsort.** Lieferfläche, Bündelung, betroffene Person, Dauer und Rückweg zusammen betrachten. Wiederholte Schübe können Sicht, Atmung, Halt oder Verständigung beeinträchtigen und das Sichern erschweren. Eine kurze Querung und ein langer Stand in derselben Bahn haben unterschiedliche Folgen. Rückzug durch die Rinne verlängert die Exposition. Schutz hinter einer Stufe ist nur bei belegter Geometrie plausibel.
+
+**Grenze der Empfehlung.** Sind Lieferfläche oder Rückzug bei möglicher schwerer Folge ungeklärt, bleibt die betroffene Linie offen. Bei anhaltender Beeinträchtigung und fehlender geschützter Alternative gegen den Einstieg entscheiden. Eine andere Linie hilft nur, wenn sie die relevante Bahn einschließlich Abstieg meidet. Kein Rückzugsmanöver aus der Ferne vorgeben.
+
+**Belege.** [American Alpine Institute, Spindrift Avalanches](https://www.alpineinstitute.com/spindrift-avalanches/) beschreibt den Mechanismus aus der Praxis. [Avalanche Canada, Super Bock](https://avalanche.ca/fr/resources/ice-climbing/atlas/super-bock) dokumentiert sowohl Spindrift als auch einen separaten Lockerschneeabgang. Diese Einzelfälle belegen keine Häufigkeit für die Alpen. Die Prüfung nach Aufenthaltsorten ist eine redaktionelle Ableitung. [Routenabschnitte](../ice_climbing/Route.md)
 
 ---
 

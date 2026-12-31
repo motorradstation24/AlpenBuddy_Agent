@@ -11,10 +11,10 @@ Der [Einstieg nach Fragen](../knowledge/ice_climbing/INDEX.md) führt zu den Fac
 |Reichen unsere Fertigkeiten und Rückzugsmöglichkeiten?|[Ausrüstung, Technik und Notfall](../knowledge/ice_climbing/Technik.md)|
 |Was ändert die spätere Rückkehr?|[Exposition der gesamten Route](../knowledge/ice_climbing/Route.md)|
 
-Für den [Agenten-Skill](../.agents/skills/ice-climbing/SKILL.md) beim Entpacken den versteckten Ordner .agents sowie knowledge in derselben relativen Lage erhalten. Der [Quellenvergleich](../knowledge/research/Quellenvergleich.md) trennt Lehrregeln, Messungen und Fallberichte. [Quellen](../knowledge/research/ice_sources.md) · [Datenbedarf und Beobachtungsbogen](../knowledge/research/ice_data_requirements.md) · [Forschung](../knowledge/research/ice_research_report.md)
+Für den [Agenten-Skill](../.agents/skills/ice-climbing/SKILL.md) beim Entpacken den versteckten Ordner .agents sowie knowledge in derselben relativen Lage erhalten. Der [Quellenvergleich](../knowledge/research/Quellenvergleich.md) trennt Lehrregeln, Messungen und Fallberichte. [Quellen](../knowledge/research/ice_sources.md) · [Datenbedarf und Beobachtungsbogen](../knowledge/research/ice_data_requirements.md) · [Forschung](../knowledge/_archiv/ice_research_report.md)
 
 ## Prüfung
 
-Zuerst nur die [zwölf Praxisfragen](../knowledge/research/Praxisfragen.md) beziehungsweise [26 weiteren Aufgaben](../knowledge/research/ice_validation_inputs.md) vorlegen. Erst anschließend die [Praxiskriterien](../knowledge/research/Praxis_Pruefschluessel.md) und den [Fachschlüssel](../knowledge/research/ice_validation_key.md) öffnen.
+Zuerst nur die [zwölf Praxisfragen](../knowledge/_pruefung/aufgaben/Praxisfragen.md) beziehungsweise [26 weiteren Aufgaben](../knowledge/_pruefung/aufgaben/ice_validation_inputs.md) vorlegen. Erst anschließend die [Praxiskriterien](../knowledge/_pruefung/loesungen/Praxis_Pruefschluessel.md) und den [Fachschlüssel](../knowledge/_pruefung/loesungen/ice_validation_key.md) öffnen.
 
-[Eigene Antworten](../knowledge/research/Praxistest.md) · [Lückenliste, Nachprüfung und Grenzen](../knowledge/research/Abgleich.md). Die unabhängige fachliche Abnahme steht aus.
+[Eigene Antworten](../knowledge/_archiv/Praxistest.md) · [Lückenliste, Nachprüfung und Grenzen](../knowledge/_archiv/Abgleich.md). Die unabhängige fachliche Abnahme steht aus.

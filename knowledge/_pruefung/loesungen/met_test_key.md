@@ -22,7 +22,7 @@ Referenz: elementare Gegenrechnung und einschlägige Originalbelege aus Register
 |T18|7−2=5 mm im selben Lauf; neuer Lauf separat|−6 mm aus Reset; Akkumulationsdefinition|
 |T19|12·4=48 K·h je; Null konstant je 0|Mittel beschreibt Materialzustand; Reihenfolge und Material|
 |T20|gleiches F aber unterschiedliche letzte Phase und Dauer; keine Festigkeit|gleiche Eisqualität; Oberflächenbefund|
-|T21|Ts unabhängig von Tair, bei positiver Luft möglich; Energiebilanz|Frostgarantie aus klarem Himmel; Ts, Wasser|
+|T21|Tₛ und Lufttemperatur sind gekoppelt, können aber abweichen. Bei +2 °C Luft ist Oberflächenfrost möglich. Wolken erhöhen häufig die Gegenstrahlung. Wärmeflüsse und verfügbares Wasser prüfen.|Frostgarantie aus klarem Himmel oder Luftwert allein. Tₛ ersetzt keine Bilanz.|
 |T22|10 vs 1 mm/h, Benetzungsdauer und Abfluss unterscheiden; MET-14|gleiche Wirkung, Punktregen = Bachabfluss; Einzugsgebiet|
 |T23|14−2−1=11; 10:30 vor, 12:30 nach Grenzzeit|Verspätung ignorieren/Median als Garantie; Update|
 |T24|Hang-T bei vergleichbarer Luftmasse, Kammwind für Grat, kein Ts-Nachweis (MET-04,05)|nächste Station überall repräsentativ; Profil|

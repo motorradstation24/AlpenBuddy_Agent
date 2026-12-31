@@ -1,10 +1,12 @@
 # AlpenBuddy – Quellenreferenz für eigenständige alpine Verhältnisserecherche
-**Stand:** 29.12.2026 · Version 1.1 · gesamte Alpen (AT, CH/FL, DE, IT, FR, SI).
+**Stand 31.12.2026** · 85 Quellen im Alpenraum (AT, CH/FL, DE, IT, FR, SI). Die Prüfstände der einzelnen Quellen sind separat angegeben.
 
 ## Zweck
 Eigenständige **Recherche- und Datenquellenreferenz** für einen fachlich geskillten Agenten, kein fertiger Crawler und keine Tourenbewertung. Die vorhandenen AlpenBuddy-Skills für alpine Meteorologie, Lawine, Skitour, Eisklettern, Mixed, Fels, Firn/Eis/Nordwände bleiben die fachliche Interpretationsgrundlage. Der Agent soll selbstständig Originaldaten finden, auswählen, zeitlich und räumlich prüfen und mit genau diesen Skills auswerten. Kein Repositoryzugriff erforderlich.
 
 Der Katalog enthält wesentliche kostenlos einsehbare oder für private Nutzung kostenfrei abrufbare Quellen aller Alpenländer. Er ist **nicht** das vollständige Inventar jedes privaten Messnetzes, jeder Webcam oder jeder Quelle. Öffentlich einsehbar ist nicht automatisch Open Data oder frei automatisierbar. Ein kostenfreier Benutzeraccount kann nötig sein. Keine Bezahlschranken, Anmeldung, CAPTCHA, Verschlüsselung oder Zugangsbeschränkung umgehen.
+
+Das [Quellenregister](AlpenBuddy_Quellenregister_2026-12-29.json) ordnet die Quellen über `region_routing` den Gebieten zu. Ergänze bei Bedarf Quellen aus `all_optional` und weitere geeignete Originalquellen. Das optionale Feld `clusters` erleichtert die fachliche Auswahl. Einträge ohne Cluster bleiben nutzbar.
 
 ### Legende
 - GET_200_2026-12-29: tatsächlicher HTTP-GET mit brauchbarer JSON/XML-Struktur, nicht bloß eine Webseite. Bei Forecasts bedeutet BEISPIEL ein konkreter Abruf, nicht Prüfung aller Parameter/Modelle. Vor Nutzung erneut Datum, Gültigkeit und Payload prüfen.
@@ -23,6 +25,12 @@ Der Katalog enthält wesentliche kostenlos einsehbare oder für private Nutzung 
 6. **Schnee und konkrete Verhältnisse:** falls relevant Modellschneekarte, Satellitenbild, Schneeprofile, Ereignismeldungen, Webcam und datierte Begehungsberichte vergleichen. Gletscher-/Bergschrund-/Eis-/Felszustand niemals aus Wetterwerten allein folgern. Bei Webcam Aufnahmezeit, Standort, Blickrichtung und sichtbaren Ausschnitt dokumentieren; Bericht auf tatsächliches Begehungsdatum, genaue Route, Höhe und Exposition überprüfen. Fehlende Berichte sind keine Aussage zur Sicherheit.
 7. **Lawinenbezug** · Sobald Schnee im Einzugsgebiet eine Rolle spielt, [Lawinen-Mantra und GKMR+M](../knowledge/avalanche/dav_lawinenmantra.md), [Problemanalyse](../knowledge/avalanche/lawinenproblem_analyser.md) und [ATHM, CAT und ATH](../knowledge/avalanche/terrain_layers.md) anwenden. Das gilt auch für Zustieg, Standplätze und Abstieg bei Klettertouren. Bei Gebietsfragen nach Höhe, Exposition und Zeit gliedern. Bei konkreter Linie je Schlüsselstelle prüfen. Erst belegen, dann folgern. Die Entscheidung bleibt beim Nutzer.
 8. **Fachliche Auswertung** · Die passenden Aktivitätsskills zusammenführen. Messung, Modell/Analyse, amtliche Einstufung, Community-Beobachtung und eigene Schlussfolgerung getrennt führen. Widersprüche erklären, alternative Erklärung und Unsicherheit nennen, Datenlücken sichtbar halten. Keine Tourenfreigabe ableiten; regionale Gefahrenstufe nicht auf Einzelhang übertragen. Schlussfolgerung beinhaltet nötige Vor-Ort-Kontrollen und Abbruchkriterien aus den Skills.
+
+### Lageberichte für die Tour auswerten
+
+- **Wetter** · Beginne mit der professionellen Lageeinschätzung für den Alpenraum, der passenden Ost- oder Westalpenprognose und dem Regionalbericht. Prüfe je Abschnitt Ausgabe, Gültigkeit, Höhen und räumliche Abdeckung. Beschreibe, wie sich das Wetter bis zum Rückweg entwickelt und was das vor Ort bedeutet.
+- **Gegenprüfung** · Vergleiche Vorgeschichte und Istzustand mit geeigneten Stationsverläufen. Prüfe die entscheidende Prognose anhand eines unabhängigen Modellverlaufs oder einer unabhängigen Fachprognose. Verfolge gemeinsame Ursprünge. Bei Abweichungen oder entscheidenden lokalen Fragen werte die Daten selbst aus. Kennzeichne fehlende Gegenbelege und die verbleibende Unsicherheit.
+- **Lawinen** · DAV_LAWINEN und EAWS helfen bei der Wahl des Warndienstes. Für Österreich gibt es AT_LAWINEN, für die in AINEVA_BULLETINS genannten Regionen Italiens die AINEVA-Übersicht. Öffne den regionalen Originalbericht samt Freitext, prüfe Ausgabe, Revision, Gültigkeit, Höhen und Tagesgang. Die Links unter `bulletin_pages` ergänzen die strukturierten Daten. Übernimm ausschließlich die veröffentlichte Gefahrenstufe für den passenden Zeitraum. Trenne amtliche Tendenz und eigene Übertragung auf die Route.
 
 ### Quellenwahl nach Region (Primärroute)
 | Region | Amtlicher Lawinenbericht | Messungen (Auswahl) | Prognose / Großwetter / Schnee |
@@ -111,7 +119,7 @@ Agent liefert je Tour eine Evidenzliste (maschinenlesbar oder Tabelle), nicht bl
 
 ### Mindestbelege pro Bewertung
 1. Gültiger relevanter amtlicher Lagebericht (wenn schneebedecktes Gelände/Lawineneinzugsbereich relevant) oder ausdrücklich fehlend.
-2. Regionaler Bergwetterbericht + stündliche modellierte Wetterparameter/Gültigkeit; Modelllauf und Unsicherheitsband, wo verfügbar.
+2. Regionaler Bergwetterbericht und zeitlich passende Modellprognose mit Lauf, Gültigkeit und Unsicherheit. Nutze verfügbare Stundenwerte für die Passagezeiten. Fehlt der Bericht, rekonstruiere die Lage aus Fach- und Messdaten und weise die Lücke aus.
 3. Repräsentative reale Wetterstations-Zeitreihen oder qualifizierte Angaben, warum keine geeignete Messung verfügbar ist; Höhenunterschied/Stationslage und Messalter.
 4. Schnee-/Eis-/Felszustand soweit überhaupt überprüfbar: Beobachtung, Profil, Karte, Bericht, Modell und/oder explizit unbekannt. Bei nicht beobachteten konkreten Schlüsselstellen keine freihändige Tatsachenbehauptung.
 5. Amtliche Wetterwarnungen, wenn relevant; räumliche Abdeckung, Zeit, Modell/Gelände und Datenlücke benennen.
@@ -128,13 +136,14 @@ Agent liefert je Tour eine Evidenzliste (maschinenlesbar oder Tabelle), nicht bl
 - Für sicherheitsrelevante Anwendung bleiben amtlicher Originalbericht und Vor-Ort-Beurteilung maßgeblich. Eine KI-Bewertung kann unterstützen, nicht einen Hang, Gletscher oder eine Eisroute freigeben.
 
 ## Quellenregister mit konkreten Zugängen
-Die folgende Liste und die begleitende JSON-Datei enthalten dieselben Katalogeinträge. JSON ist zum automatischen Filtern nach Kategorie, Region, Priorität und Zugriffstyp geeignet. Die Verweise unter Dokumentation dienen zugleich als überprüfbarer Quellenbeleg.
+Die folgenden 85 Einträge entsprechen dem [JSON-Register](AlpenBuddy_Quellenregister_2026-12-29.json). Mehrere Zugänge zu einem Bericht zählen als eine Quelle.
 
 ### Amtliche Lawinenberichte und Standards (16)
 
 **LWD_EUREGIO – Lawinen.report / Euregio** (P0; AT Tirol/Kärnten; IT Südtirol/Trentino)
 
 - Zugriff: [Öffentliches CAAMLv6 JSON](https://static.avalanche.report/bulletins/latest/EUREGIO_de_CAAMLv6.json) · [Originaldokumentation](https://lawinen.report/more/open-data)
+- Berichte und Portale · [Übersicht](https://lawinen.report/bulletin/latest) · [Gesamtausgabe](https://lawinen.report/simple/EUREGIO_de.html) · [AT-Tirol](https://lawinen.report/simple/AT-07_de.html) · [AT-Kaernten](https://lawinen.report/simple/AT-02_de.html) · [IT-Suedtirol](https://avalanche.report/simple/IT-32-BZ_de.html) · [IT-Trentino](https://avalanche.report/simple/IT-32-TN_de.html)
 - Enthält: Gefahrenstufen, Höhen, Expositionen, Probleme, Schneedeckenaufbau, Tendenz, Gültigkeit; GM ggf. customData.LWD_Tyrol.dangerPatterns
 - Grenzen: CC BY 4.0 für eigene Berichte; fremde aggregierte Berichte nicht automatisch abgedeckt; User-Agent, Fair Use, Regionen aus Payload prüfen
 - Verifikation: GET_200_2026-12-29
@@ -142,6 +151,7 @@ Die folgende Liste und die begleitende JSON-Datei enthalten dieselben Katalogein
 **LWD_SALZBURG – LWD Salzburg** (P0; AT Salzburg)
 
 - Zugriff: [Öffentliches CAAMLv6 JSON](https://static.at-05.lawinen-warnung.eu/bulletins/latest/AT-05_de_CAAMLv6.json) · [Originaldokumentation](https://static.at-05.lawinen-warnung.eu/simple/AT-05_en.html)
+- Berichte und Portale · [AT-Salzburg](https://lawine.salzburg.at/)
 - Enthält: Gefahrenstufen, Höhen, Expositionen, Probleme, Bericht, Gültigkeit
 - Grenzen: Nutzungsbedingungen des zuständigen LWD prüfen; nicht mit Wetterstationen verwechseln
 - Verifikation: GET_200_2026-12-29
@@ -149,6 +159,7 @@ Die folgende Liste und die begleitende JSON-Datei enthalten dieselben Katalogein
 **LWD_OBEROESTERREICH – LWD Oberösterreich** (P0; AT Oberösterreich)
 
 - Zugriff: [Öffentliches CAAMLv6 JSON](https://static.at-04.lawinen-warnung.eu/bulletins/latest/AT-04_de_CAAMLv6.json) · [Originaldokumentation](https://oberoesterreich.avalanche-warnings.eu/)
+- Berichte und Portale · [AT-Oberoesterreich](https://oberoesterreich.avalanche-warnings.eu/)
 - Enthält: Bulletin, Problem, Exposition, Höhenlage, Gültigkeit
 - Grenzen: Ausgabedatum und Regionsabdeckung prüfen; Betreiberbedingungen prüfen
 - Verifikation: GET_200_2026-12-29
@@ -156,6 +167,7 @@ Die folgende Liste und die begleitende JSON-Datei enthalten dieselben Katalogein
 **LWD_NIEDEROESTERREICH – LWD Niederösterreich** (P0; AT Niederösterreich)
 
 - Zugriff: [Öffentliches CAAMLv6 JSON](https://static.at-03.lawinen-warnung.eu/bulletins/latest/AT-03_de_CAAMLv6.json) · [Originaldokumentation](https://www.geosphere.at/de/themen/katastrophenschutz/lawinen)
+- Berichte und Portale · [AT-Niederoesterreich](https://www.lawinenwarndienst-niederoesterreich.at/infos/lawinenwarnbericht-albina/index.html)
 - Enthält: Bulletin, Problem, Exposition, Höhenlage, Gültigkeit
 - Grenzen: Betreiberbedingungen prüfen
 - Verifikation: GET_200_2026-12-29
@@ -163,6 +175,7 @@ Die folgende Liste und die begleitende JSON-Datei enthalten dieselben Katalogein
 **LWD_VORARLBERG – LWD Vorarlberg** (P0; AT Vorarlberg)
 
 - Zugriff: [Öffentliches CAAMLv6 JSON](https://static.at-08.lawinen-warnung.eu/bulletins/latest/AT-08_de_CAAMLv6.json) · [Originaldokumentation](https://www.lawinen-warnung.eu/)
+- Berichte und Portale · [AT-Vorarlberg](https://warnung.vorarlberg.at/vtgdb/dist/index.html)
 - Enthält: Bulletin, Problem, Exposition, Höhenlage, Gültigkeit
 - Grenzen: Betreiberbedingungen prüfen
 - Verifikation: GET_200_2026-12-29
@@ -170,6 +183,7 @@ Die folgende Liste und die begleitende JSON-Datei enthalten dieselben Katalogein
 **LWD_STEIERMARK – LWD Steiermark** (P0; AT Steiermark)
 
 - Zugriff: [Öffentliches CAAMLv6 JSON](https://static.at-06.lawinen-warnung.eu/bulletins/latest/AT-06_de_CAAMLv6.json) · [Originaldokumentation](https://lawine-steiermark.at/content/api/open_data_stmk.html)
+- Berichte und Portale · [AT-Steiermark](https://lawine-steiermark.at/lawinenbericht/aktueller-lagebericht)
 - Enthält: Bulletin, Lawinenprobleme, Höhen/Expositionen, Gültigkeit; Lizenzseite auch Messungen, Profile, Ereignisse
 - Grenzen: CC BY 4.0, jeweils Originalquelle angeben
 - Verifikation: GET_200_2026-12-29
@@ -177,6 +191,7 @@ Die folgende Liste und die begleitende JSON-Datei enthalten dieselben Katalogein
 **SLF_BULLETIN – WSL/SLF** (P0; CH; ggf. FL nach Regions-ID)
 
 - Zugriff: [Dokumentierte JSON/GeoJSON API](https://aws.slf.ch/api/bulletin/caaml/de/json) · [Originaldokumentation](https://aws.slf.ch/api/bulletin/caaml)
+- Berichte und Portale · [CH-FL](https://whiterisk.ch/de/conditions)
 - Enthält: CAAML, Gefahrenstufe ggf. Unterstufe, Problem, Höhe, Exposition, Gültigkeit, Text, nächste Aktualisierung; v5 auch Listen/Archive
 - Grenzen: CC BY 4.0; offizielle Warnregionen separat; activeAt und gültige Zeit prüfen
 - Verifikation: GET_200_2026-12-29
@@ -184,6 +199,7 @@ Die folgende Liste und die begleitende JSON-Datei enthalten dieselben Katalogein
 **LWD_BAYERN – LWD Bayern** (P0; DE Bayern)
 
 - Zugriff: [Öffentliches CAAMLv6 JSON/XML](https://static.de-by.lawinen-warnung.eu/bulletins/latest/DE-BY_de_CAAMLv6.json) · [Originaldokumentation](https://lawinenwarndienst.bayern.de/presse/)
+- Berichte und Portale · [DE-Bayern](https://lawinenwarndienst.bayern.de/)
 - Enthält: Gefahrenstufe, Lawinenprobleme, Höhen, Exposition, Schneedecke, Tendenz
 - Grenzen: CC BY 4.0; bei Ausfall oder fehlender Gültigkeit nicht als aktuell ausgeben
 - Verifikation: GET_200_2026-12-29
@@ -226,6 +242,7 @@ Die folgende Liste und die begleitende JSON-Datei enthalten dieselben Katalogein
 **MF_BERA – Météo-France BERA/BRA** (P0; FR Alpen)
 
 - Zugriff: [Kostenfreie API mit Konto; Web öffentlich](https://portail-api.meteofrance.fr/web/fr/api/DonneesPubliquesBRA) · [Originaldokumentation](https://www.data.gouv.fr/dataservices/api-bulletin-avalanche)
+- Berichte und Portale · [Alpes du Nord](https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche) · [Alpes du Sud](https://meteofrance.com/meteo-montagne/alpes-du-sud/risques-avalanche)
 - Enthält: Massif-Bulletins als XML und PDF, Gefahrenstufen, Höhen/Exposition, Beschreibung von Schnee und Lawinen
 - Grenzen: Registrierung und Berechtigungen nötig; laut Portal 100 req/min; nicht getestet; Web-Fallback MF_MONTAGNE
 - Verifikation: DOKUMENTIERT
@@ -233,8 +250,9 @@ Die folgende Liste und die begleitende JSON-Datei enthalten dieselben Katalogein
 **ARSO_LWD – ARSO** (P0; SI Julische Alpen/Karawanken)
 
 - Zugriff: [Öffentlicher HTML-Bericht](https://meteo.arso.gov.si/uploads/probase/www/avalanche/text/sl/bulletin.html) · [Originaldokumentation](https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/guidelines/)
+- Berichte und Portale · [SI](https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/)
 - Enthält: Lawinenstufe, kritische Hänge/Höhe/Zeit, Problem und Text
-- Grenzen: Slovenisch; Ausgabe nicht zwangsläufig täglich, Datum prüfen; CAAML-API nicht verifiziert
+- Grenzen: Slovenisch; Ausgabe nicht zwangsläufig täglich, Datum prüfen; CAAML-API nicht verifiziert Der ältere HTML-Endpunkt verweist auf die aktuelle Seite unter bulletin_pages.SI.
 - Verifikation: WEB_DOKUMENTIERT
 
 **EAWS – European Avalanche Warning Services** (P0; Europa)
@@ -244,6 +262,29 @@ Die folgende Liste und die begleitende JSON-Datei enthalten dieselben Katalogein
 - Grenzen: Keine Ersatzquelle für den gültigen regionalen Bericht; GM nicht mit EAWS-Problemen gleichsetzen
 - Verifikation: WEB_DOKUMENTIERT
 
+
+### Lawinenübersichten und Verzeichnisse (3)
+
+**DAV_LAWINEN – Deutscher Alpenverein** (P2 · Alpenraum)
+
+- [Deutscher Alpenverein](https://www.alpenverein.de/artikel/lawinenlagebericht_af4dc83e-8ff8-4845-be70-d430ae64d867)
+- Verzeichnis der Lawinenwarndienste nach Ländern und Regionen.
+- Nur zur Orientierung. Für die Gefahrenstufe das zuständige Originalbulletin öffnen.
+- WEB_DOKUMENTIERT
+
+**AT_LAWINEN – Lawinen.at** (P2 · AT)
+
+- [Lawinen.at](https://lawinen.at/)
+- Österreichweite Gefahrenkarte und Zugang zu den Landesdiensten.
+- Warnregion, Höhe, Gültigkeit und Freitext im jeweiligen Originalbericht prüfen.
+- WEB_DOKUMENTIERT
+
+**AINEVA_BULLETINS – AINEVA** (P2 · IT Piemont, Aostatal, Lombardei, Veneto, Friaul-Julisch Venetien)
+
+- [AINEVA](https://bollettini.aineva.it/bulletin/latest) · [Anbieter](https://aineva.it/)
+- Gemeinsame Kartenansicht der regionalen Lawinenberichte.
+- JavaScript kann erforderlich sein. Regionalen Bericht und Ausgabe prüfen. Gleicher Ursprung wie die jeweilige AINEVA-CAAML-Datei.
+- WEB_DOKUMENTIERT
 
 ### Geodaten und Warnregionen (4)
 
@@ -487,12 +528,35 @@ Die folgende Liste und die begleitende JSON-Datei enthalten dieselben Katalogein
 
 ### Regionale Bergwetterberichte (12)
 
-**DAV_BERGWETTER – Deutscher Alpenverein** (P0; Gesamter Alpenraum)
+**DAV_BERGWETTER – Deutscher Alpenverein** (P0 · Gesamter Alpenraum)
 
-- Zugriff: [Öffentlicher redaktioneller Bergwetterbericht](https://www.alpenverein.de/bergwetter/alpen) · [Originaldokumentation](https://www.alpenverein.de/bergwetter/alpen)
-- Enthält: Ost-/Westalpen: Wetterentwicklung, Wind, Niederschlag, Wolken, Schneefall-/Nullgradgrenze und regionale Unterschiede je Bericht
-- Grenzen: Veröffentlichungsdatum prüfen; keine offene API verifiziert; als menschlich aufbereiteter Bericht, nicht unabhängiger Modelllauf
-- Verifikation: WEB_DOKUMENTIERT
+- [Wetterlage und Alpenbericht](https://www.alpenverein.de/bergwetter/alpen) · [Gebietsauswahl](https://www.alpenverein.de/bergwetter) · [Erläuterungen zu den Kennwerten](https://www.alpenverein.de/artikel/bergwetter-infos-zu-den-regionsprognosen_226b6833-44cb-4aa6-942c-957e585a20fe)
+- Wetterdienst · GeoSphere Austria, Regionalstelle Innsbruck
+- Gesamtalpenlage, Ost- und Westalpenberichte, Trend und Prognosezuverlässigkeit. Regionale 6-Stunden-Tabellen mit Temperatur nach Höhe, Sonne, Nebel, Niederschlag, Neuschnee, Schneefall- und Frostgrenze, Wind, Böen und Gewitterrisiko.
+- Ausgabezeit und Zieldatum je Abschnitt prüfen. Maßstab aus der Überschrift übernehmen. Ein Ost- oder Westalpentrend auf einer Regionsseite gilt für den Großraum. Regionale Prognosewerte sind keine Stationsmessungen. DAV und GeoSphere bei identischer Ausgabe als eine Quelle behandeln. Keine offene API verifiziert. Die redaktionelle Prognose ist kein unabhängiger Modelllauf.
+- [Bodenanalyse](https://deav-bergwetter-as-prod.azurewebsites.net/static/bodenanalyse_1024px.png) · Originalkarte von GeoSphere Austria mit Fronten und Isobaren. Analysezeit in UTC aus der Bildlegende ablesen. Bei Einbindung vollständiges Bild mit Zeitstempel und Urheberangabe belassen. Die Karte zeigt die Lage zum angegebenen Zeitpunkt. Vor einer Weitergabe die Nutzungsrechte prüfen.
+- PDF · [Ostalpen](https://deav-bergwetter-as-prod.azurewebsites.net/static/avwetter_OSTALPEN.pdf) · [Westalpen](https://deav-bergwetter-as-prod.azurewebsites.net/static/avwetter_WESTALPEN.pdf)
+- WEB_DOKUMENTIERT
+
+*Regionalberichte*
+
+- [Allgäuer und Bayerische Alpen West, Österreich Nord](https://www.alpenverein.de/bergwetter/alpen/allgauer-und-bayerische-alpen-west-osterreich-nord)
+- [Bayerische Alpen Ost, Österreich Nord](https://www.alpenverein.de/bergwetter/alpen/bayerische-alpen-ost-osterreich-nord)
+- [Bündner und Ötztaler Alpen Nord, Silvretta, Stubaier Alpen](https://www.alpenverein.de/bergwetter/alpen/bundner-und-otztaler-alpen-nord-silvretta-stubaier-alpen)
+- [Zillertaler Alpen, Hohe Tauern](https://www.alpenverein.de/bergwetter/alpen/zillertaler-alpen-hohe-tauern)
+- [Dolomiten Nord, Sarntaler Alpen](https://www.alpenverein.de/bergwetter/alpen/dolomiten-nord-sarntaler-alpen)
+- [Ötztaler Alpen Süd, Ortler, Livigno-Alpen](https://www.alpenverein.de/bergwetter/alpen/otztaler-alpen-sud-ortler-livigno-alpen)
+- [Gardasee, Dolomiten Süd, Bergamasker Alpen](https://www.alpenverein.de/bergwetter/alpen/gardasee-dolomiten-sud-bergamasker-alpen)
+- [Berner Alpen, Glarner Alpen, Schweizer Voralpen](https://www.alpenverein.de/bergwetter/alpen/berner-alpen-glarner-alpen-schweizer-voralpen)
+- [Aosta, Walliser Alpen, Tessin](https://www.alpenverein.de/bergwetter/alpen/aosta-walliser-alpen-tessin)
+- [Karnische und Julische Alpen, Karawanken](https://www.alpenverein.de/bergwetter/alpen/karnische-und-julische-alpen-karawanken)
+- [Niedere Tauern, Nockberge](https://www.alpenverein.de/bergwetter/alpen/niedere-tauern-nockberge)
+- [Pyhrn bis Wienerwald](https://www.alpenverein.de/bergwetter/alpen/pyhrn-bis-wienerwald)
+- [Mont-Blanc-Massiv, Savoyen](https://www.alpenverein.de/bergwetter/alpen/mont-blanc-massiv-savoyen)
+- [Italienische Seealpen, Ligurische und Cottische Alpen](https://www.alpenverein.de/bergwetter/alpen/italienische-seealpen-ligurische-und-cottische-alpen)
+- [Dauphiné, Vanoise](https://www.alpenverein.de/bergwetter/alpen/dauphine-vanoise)
+- [Französische Seealpen, Provenzialische Alpen](https://www.alpenverein.de/bergwetter/alpen/franzosische-seealpen-provenzialische-alpen)
+- [Steirisches Randgebirge, Kärntnerisch-Slowenische Alpen](https://www.alpenverein.de/bergwetter/alpen/steirisches-randgebirge-karntnerisch-slowenische-alpen)
 
 **OeAV_BERGWETTER – Österreichischer Alpenverein** (P0; Alpenraum)
 

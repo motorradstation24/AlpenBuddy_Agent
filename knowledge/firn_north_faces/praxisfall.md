@@ -29,3 +29,7 @@ A erlaubt die plausiblere Tendenz zu Wiedergefrieren des zuvor feuchten Schnees;
 
 ### Variation
 Fall A erhält einen aktuellen, ortsauflösenden Bericht genau des Übergangs: die frühere Überdeckung ist nicht mehr vorhanden und ein offener Spalt sichtbar; keine geprüfte Alternative bekannt. Der Befund über die Geometrie ist nun deutlich stärker und ungünstig; dadurch ist die bisherige Unbekanntheit der Überdeckung teilweise aufgelöst. Die Passierbarkeit bleibt ohne alternative Linien- und Nahprüfung ungeklärt; weder Schneequalität weiter oben noch Seracgefährdung oder Abstiegszustand verbessern sich. Wichtigster noch fehlender Befund: qualifizierte aktuelle Information zum tatsächlichen Übergang und möglichen Alternativen; anschließend separat Rückweg.
+
+### Zusatzvariante · dünn überschneite Steilstufe
+
+Nach einer klaren Nacht trägt die Oberfläche im flachen Becken. Am Geländeknick liegen wenige Zentimeter Neuschnee auf hartem Eis, darunter ein Abbruch. Die weiße Fläche verdeckt mögliche Öffnungen und die Rutschfläche. Für die Steilstufe bleiben Spaltensturz und Mitreißen gemeinsam zu klären. Der letzte geschützte Entscheidungspunkt muss vor der Steilstufe liegen. Ohne geeignete Beurteilung der Sicherungsmöglichkeiten und des späteren Rückwegs keine Empfehlung für die Variante. [Gletscherübergang](praxiswissen.md#spalten)

@@ -1,4 +1,7 @@
 # Praxismatrix: Arbeitsstand vor der Quellenrecherche
+
+> Historischer Arbeitsstand. Für aktuelle fachliche Aussagen den [Facheinstieg](../INDEX.md) verwenden. Frühere Prüfergebnisse gelten nur für die damalige Fassung.
+
 Die Fragen definieren die Prüfung; keine dieser Erwartungen ist schon ein Befund. Nummern entsprechen dem Auftrag.
 |Nr.|Frage / Entscheidung|Benötigt|Fehlschluss|Antwortziel|
 |---|---|---|---|---|

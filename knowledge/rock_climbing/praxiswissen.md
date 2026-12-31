@@ -1,5 +1,7 @@
 # Felsklettern – Nässe, Abtrocknung, Wärme und Wind
 
+<a id="bilanz"></a>
+
 ## 1. Analyse als lokale Wasser- und Wärmebilanz
 Nicht aus „Regen beendet“ oder „Südwand“ auf durchgehend trockenen Fels schließen. Rekonstruiere fünf Zustandsgrößen: sichtbare Wasserfilme, Feuchte in Poren/Rissen, aktive Wasserzufuhr, lokale Felsoberflächentemperatur und Zugänglichkeit/Griffigkeit. Temperatur und Feuchte sind Orts- und Zeitgrößen, nicht Eigenschaften der gesamten Tour.
 
@@ -10,6 +12,8 @@ Nicht aus „Regen beendet“ oder „Südwand“ auf durchgehend trockenen Fels
 - Tagesgang: für die tatsächlich besuchte Seillänge und Standzeit berechnen/abschätzen (Schattenwechsel, Horizont, Überhang, windoffene Kante, Zug-/Ausstieg). Ein älterer Befund trockener Platte verliert bei neuer Benetzung seine Aussagekraft; ein Bericht über typische Sickerstellen kann als Hinweis auf Gelände erhalten bleiben.
 
 Meteorologie liefert Höhe/Exposition, lokale Niederschlagsphase/-richtung, Stundenverlauf von Lufttemperatur, Wolken, Strahlung, Taupunkt, Wind/Böen, mögliche Gewitter. Station oder Modell mit Höhe, Lage und Berechnungsdauer kennzeichnen; die Messfeldbedingungen sind selten identisch. Bei Schnee/Eis im Zustieg oder Ausstieg ggf. Lawinen-, Mixed- oder Firn-Skill. Lokale Kletterregel und aktuelle Sperrung separat recherchieren. Mit direkt bereitgestellten Daten sind bedingte Erwartungen möglich.
+
+<a id="trocknung"></a>
 
 ## 2. Mechanismen der Abtrocknung
 Ein Wasserfilm trocknet, wenn Abfluss/Verdunstung die erneute Zufuhr übersteigen. Als qualitative Bilanz:
@@ -31,6 +35,8 @@ Gespeicherte Feuchte in Poren und Klüften kann später wieder austreten; eine t
 | Wasserführendes Band / Vegetation | speichert, sammelt und verteilt Regen/Schmelzwasser | trockenes Einzugsgebiet oder Abfluss an anderer Linie; lokal zu identifizieren |
 | Standplatz / Kante | Exposition kann bei Wind trocknen | Körper kühlt während Standzeit aus, Böen erschweren Seilhandling/Verständigung; Hangabfluss kann exponierte Stelle nass halten |
 
+<a id="gestein"></a>
+
 ## 3. Gestein: Tendenz statt feststehender Trockenzeit
 Wasseraufnahme und Wassertransport hängen getrennt von Matrixporosität, Kluft-/Schichtflächen und Verwitterung ab. Der Name eines Gesteins schließt lokale feuchte, lockere oder polierte Felsstellen nicht aus. Allgemeine Materialtendenzen aus Hydrogeologie sind kein Belastbarkeitsnachweis konkreter Griffe ([R03](quellen.md#r03), [R04](quellen.md#r04)).
 
@@ -44,6 +50,8 @@ Wasseraufnahme und Wassertransport hängen getrennt von Matrixporosität, Kluft-
 
 Reibung ist eine Kontaktfrage (Oberfläche, Wasserfilm, Schuh/Gummi, Rauigkeit, Politur, Algen/Moos, Schmutz), nicht nur geologische Klassifikation. Nasse Felsfläche kann rutschig sein, ohne Festigkeitsverlust; feuchter Fels kann Festigkeit verlieren, auch wenn seine Oberfläche scheinbar griffig bleibt. Laborversuche mit vollständig wassergesättigten und stark getrockneten Proben liefern keine prozentuale Festigkeitsreduktion einer bestimmten Griffform nach Regen. Access Fund bezieht Empfehlungen auf nordamerikanischen Sandstein; der Sächsische Bergsteigerbund verlangt an seinen Felsen Verzicht bei Nässe. Das ist keine alpenweit einheitliche Regel. Gebietsspezifische Vorgaben und Einschränkungen prüfen ([R05](quellen.md#r05), [R06](quellen.md#r06), [R07](quellen.md#r07)). Keine universelle Mindestwartezeit oder Reibungsrangfolge der fünf Gesteine. Keine Grenzfeuchte aus Bildfarbe oder Fingertest ableiten.
 
+<a id="temperatur"></a>
+
 ## 4. Temperaturgeschichte: Luft, Fels, Körper
 **Lufttemperatur** ist Mess-/Prognosegröße, oft im belüfteten Standardmessfeld, nicht Kontaktwärme der Hand. **Felsoberflächentemperatur** ergibt sich aus absorbierter kurzwelliger Sonne, langwelliger Ausstrahlung/Gegenstrahlung, Luftaustausch, Wärmeleitung im Fels und möglicher Verdunstung. **Körpergefühl/Belastung** hängt zusätzlich von Wind, Nässe, Bekleidung, Aktivität, Strahlung, Standzeiten, Kälte der Kontaktfläche ab. In alpinen Messungen unterscheiden sich bestrahlte und abgewandte Felsflächen; Unterschiede variieren mit Gelände, Strahlung und Jahreszeit ([R08](quellen.md#r08)). Keine pauschale Korrektur in Grad.
 
@@ -52,6 +60,8 @@ Nach klarer Nacht kann unbesonnter Fels unter Lufttemperatur liegen, besonders a
 **Wind relativ zur Wand:** auflandiger Wind erzeugt ggf. Schlagregen und stärkeren Kälteaustausch; wandparalleler Wind kann Austrocknung und Seilhandling verändern; Leeseite kann geschützt, turbulent oder mit Fallböen belastet sein. Routenknick, Kanten und Schluchten verändern Wind. Station am Grat/Flachland ist nicht Standplatzwind. Prüfe Böen sowie anhaltenden Wind bei Exposition. Hände berühren kalte Flächen und sind bei Bewegung und Stand anders belastet. Nässe, Verdunstung und nasse Kleidung vergrößern Auskühlungsrisiko; Kletterer und Sichernde unterschiedlichen Stress ausgesetzt.
 
 NWS-Windchill beschreibt Wärmeverlust eines standardisierten ungeschützten Gesichts bei Wind und Kälte, ohne Sonne, nicht tatsächliche Fels- oder Materialtemperatur. Geltungsbereich der NWS-Formel: Lufttemperatur höchstens 10 °C und Wind über rund 4,8 km/h (entspricht 50 °F/3 mph); selbst dort berücksichtigt sie individuelle Kleidung, Kontaktkälte, Bewegung und Nässe nicht angemessen ([R09](quellen.md#r09)). Nicht als Grenzwert für Klettertauglichkeit verwenden. Fels wird durch Konvektion allein nicht unter Lufttemperatur gekühlt, aber Strahlung und Verdunstung sind zusätzliche Prozesse. Böen, Seilhandling, akustische Verständigung und lange Sicherungszeiten separat bewerten. Thermischer Komfort lässt sich meist qualitativ, nicht als exakte Handtemperatur vorhersagen.
+
+<a id="diagnose"></a>
 
 ## 5. Diagnosetabelle
 | Hinweis | mögliche Deutung | Gegenhypothese | entscheidender Zusatzbefund | praktische Folge |
@@ -67,7 +77,24 @@ NWS-Windchill beschreibt Wärmeverlust eines standardisierten ungeschützten Ges
 | Sonnenplatte warm, Kante stürmisch | Fels und Luft unterschiedlich thermisch | Schattenwechsel/kalter Fels in späterer SL | lokaler Sonnenbeginn, Böen, Standdauer | Wärme und Seilhandling je Passage separat |
 | Trockener Einstieg, obere Wand nicht einsehbar | gute Startbedingungen | obere Risse, Schneeschmelze oder Schatten bleiben nass | aktueller linienbezogener Oberwandbericht | entscheidendes unbekanntes Segment nicht herabstufen |
 
+<a id="urteil"></a>
+
 ## 6. Aussagekraft und Übergabe
 Eine Stationsregenmessung beschreibt, ob und wann **dort** Regen fiel; für Schlagregen am Fels nur mittel/gering. Ein aktueller Bericht derselben Linie mit genauer Passage, Uhrzeit und tatsächlichem Griffzustand ist stärker als ein Talbericht. Foto kann Wasserlauf und Sonne zeigen, falls Zeit/Perspektive/Details passen, aber keine innere Feuchte oder Tragfähigkeit belegen. Felsoberflächentemperatur möglichst am spezifischen Ort; aus Gelände und Wetter nur qualitative Tendenz, wenn Strahlung/Wind nicht räumlich aufgelöst sind. Ein trockenes Teilsegment belegt das nicht für Nachbarflächen. Konflikte als alternative Hypothesen behandeln.
 
 Im Urteil getrennt: **Fortbewegung** (Reibung, Nässe), **Absicherbarkeit** (konkrete Risse, Felszustand, eventuell ungeprüfte Fixpunkte), **objektive Gefahren** (Steinschlag in Zusammenhang mit Niederschlag/Auftauen, Gewitter, Schnee/Eis, Regeln/Sperrung), **Belastung** (Handkälte, Wartezeiten, Wind/Böen). Nasskalter oder gewittriger späterer Einstieg kann schlechter als ein früher sein, selbst wenn eine Platte zwischenzeitlich mehr trocknet. Nur vergleichen, wenn gleicher betrachteter Abschnitt, aktualisierte Passagezeiten und meteorologische Gefahren bekannt sind. Keine Freigabe und keine Prognose zur mechanischen Belastbarkeit eines Griffs.
+
+<a id="steinschlag"></a>
+
+## 7. Steinschlag aus dem Einzugsgebiet
+
+Eine abgetrocknete Kletterstelle kann unter einem aktiven Schuttband liegen. Prüfe für jede Variante auch die Wand über der Route, die Standplätze, Querungen und den späteren Abstieg.
+
+1. **Ablösegebiet.** Wo liegen Schnee- und Eisreste, lose Blöcke, Schuttbänder, offene Klüfte oder Personen über der Linie? Ausaperung kann Material freilegen. Regen, Schmelzwasser und Tritte können es kurzfristig mobilisieren. Frische helle Ausbrüche, neue Ablagerungen und beobachtete Abgänge mit Ort und Zeitpunkt festhalten.
+2. **Vorgeschichte.** Wiederholte Frostschädigung, Wassereintritt und Erwärmung von eisgefüllten Klüften können Fels längerfristig destabilisieren. Die Lufttemperatur einer Nacht beantwortet die Frage nach tieferer Kluftfüllung und Blockstabilität nicht. Exposition, Schneeschutz und lokale Geologie begrenzen den Vergleich zwischen Wänden.
+3. **Bahn.** Rinnen, Stufen, Abprallwege, benachbarte Linien, Ansammlungen und Warteplätze verfolgen. Eine trockene Ausweichroute unter demselben Einzugsgebiet teilt das Problem. Bei schlechter Sicht offenlassen, welche Bereiche tatsächlich erreicht werden.
+4. **Zeit und Konsequenz.** Erstbesonnung des Liefergebiets, Wasserzufuhr und Gruppenverkehr mit Standdauer und Rückzug abgleichen. Auch den verzögerten Abstieg prüfen. Fehlende Aktivität während einer kurzen Beobachtung schafft kein sicheres Zeitfenster. Bei aktuellen Abgängen in einer unvermeidbaren Bahn gegen diese Variante entscheiden. Bleibt die Betroffenheit bei schweren möglichen Folgen unklar, keine positive Empfehlung.
+
+**Gegenprobe.** Die Kalkplatte ist morgens trocken. Am sonnigen Band darüber schmilzt Restschnee, frische Steine liegen in der Abstiegsrinne. Der Befund zur Platte bleibt gültig. Für die Rückkehr braucht es eine neue Beurteilung der Bahn oder eine tatsächlich unabhängige Alternative.
+
+**Belege und Grenzen.** [Monitoring am Goûter, NHESS 2022](https://nhess.copernicus.org/articles/22/445/2022/index.html) zeigt lokale Zeitmuster in einem Beobachtungszeitraum von 68 Tagen. Keine Stundenverschiebung auf andere Wände übertragen. [SLF, Matterhorn](https://www.slf.ch/en/news/water-causes-rock-to-shift-on-the-matterhorn/) dokumentiert langjährigen Wassereintrag an einem Felspfeiler. [Frostschädigung, The Cryosphere 2024](https://tc.copernicus.org/articles/18/2847/2024/) beschreibt Materialprozesse. Keine der Quellen liefert eine Versagenszeit für einen bestimmten Block. Die vier Prüfschritte sind eine redaktionelle Ableitung.

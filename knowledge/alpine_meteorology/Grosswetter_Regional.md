@@ -11,7 +11,7 @@
 |---|---|---|
 |W: zonale Isohypsen, atlantische Fronten|wechselnde Warm-/Kaltsektoren, Westen oft zuerst; Stau bei Kammkomponente|Nässe/Sturm; trocken bei Rücken, Frontenband im Radar|
 |SW: Trog westlich, Feuchte aus SW|mild, feucht; bei Querkomponente Südstau/Nordföhn, im Westen oft Front zuerst|Kammwind, Wärme, Gewitter; SW allein kein Föhn; Druckgradientwechsel|
-|NW: Trog im Osten, Rücken westlich|Nordrandstau, Schauer, tiefer sinkende Schneegrenze bei Kaltluft; innere Täler manchmal abgeschirmt|Neuschnee/Verfrachtung, Übergreifen bei tiefer Feuchteschicht; Winddrehung|
+|NW: Trog im Osten, Rücken westlich|Nordrandstau, Schauer, tiefer sinkende Schneefallgrenze bei Kaltluft; innere Täler manchmal abgeschirmt|Neuschnee/Verfrachtung, Übergreifen bei tiefer Feuchteschicht; Winddrehung|
 |N: meridionale Kaltadvektion|Nordstau, Nordföhn südlich; trockenes Nordprofil auch wolkenarm|Lee-Rotor/Spindrift; Kamm kann weiterhin in Wolken liegen|
 |O/NO: östliche Strömung|je nach Ursprung trocken-kontinental oder feucht, Oststau an quer liegendem Relief|Winterkälte, Nebel; nicht automatisch trocken; Taupunkttrend|
 |S: Tief W/NW, Druckgefälle S→N|Südstau, Leeaufklarung; Scharten weiterhin im Stau|Föhnsturm und Rotor, Durchbruch nicht überall; Böensprung/Taupunktrückgang|
