@@ -133,10 +133,32 @@ def collect(folder, validate, weather_only=False):
     return plan, assets, entries
 
 
+def analysis_version(folder=None, *, historical=False):
+    """Ein alter Lauf darf nie den heutigen Stand als Analyseversion bekommen."""
+    root = Path(__file__).resolve().parents[4]
+    tag = re.match(r"AB-\d{8}-\d{2}(?!\d)", folder.resolve().name) if folder else None
+    try:
+        if tag:
+            change = (root / "changes" / (tag[0] + ".md")).read_text(encoding="utf-8-sig")
+            package = re.search(r"\*\*(?:Paket|Basis)\*\*\s+([\w.-]+)", change)
+            if package:
+                return f"{package[1]} · {tag[0]}"
+        elif not historical:
+            rules = (root / "AGENTS.md").read_text(encoding="utf-8-sig")
+            version = re.search(r"^# AlpenBuddy\s+([\w.-]+)", rules)
+            current = re.search(r"\*\*Aktueller Änderungsstand\*\*\s+\[(AB-\d{8}-\d{2})\]", rules)
+            if version and current:
+                return f"{version[1]} · {current[1]}"
+    except (OSError, UnicodeError):
+        pass
+    return tag[0] if tag else "Analysestand unbekannt"
+
+
 def freeze(folder, validate):
     plan, hashes, _ = collect(folder, validate)
     with (folder / "stand.json").open("x", encoding="utf-8") as file:
-        json.dump(hashes, file, indent=2, sort_keys=True)
+        json.dump({**hashes, "alpenbuddy_version": analysis_version(folder)}, file,
+                  indent=2, sort_keys=True)
     print("Geprüft:", ", ".join(sorted(hashes)))
     for key, reason in plan.get("offen", {}).items():
         print(f"Offen {key}: {reason}")
@@ -145,8 +167,10 @@ def freeze(folder, validate):
 def assemble(folder, report, validate):
     """Fügt die geprüften V2-Blöcke ein, bevor der Renderer den Umbruch berechnet."""
     hashes = read(local(folder, "stand.json"))
+    version = hashes.pop("alpenbuddy_version", None)
     plan, current, entries = collect(folder, validate)
     require(hashes == current, "Datenstand geändert. Ursprünglichen Stand wiederherstellen.")
+    report["alpenbuddy_version"] = version or analysis_version(folder, historical=True)
     for key in HEADERS:
         require(report.get(key, plan[key]) == plan[key], f"{key} weicht vom geprüften Stand ab")
         report[key] = plan[key]

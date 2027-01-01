@@ -453,6 +453,8 @@ def layout(d):
     return pages,scales
 
 def create(d):
+    import lauf
+
     buf=io.BytesIO()
     c=Canvas(buf,pagesize=A4,invariant=1)
     c.setAuthor('AlpenBuddy')
@@ -476,6 +478,10 @@ def create(d):
             foot.encode('cp1252')
             check(c.stringWidth(foot,'Helvetica',10)<R-L,'Zeitangabe kürzen')
             label(c,L,30,foot)
+            if n==len(pages):
+                version='AlpenBuddy '+(d.get('alpenbuddy_version') or lauf.analysis_version())
+                same_line=c.stringWidth(foot,'Helvetica',10)+c.stringWidth(version,'Helvetica',9)+12<=R-L
+                label(c,R,30 if same_line else 15,version,9,right=True)
             c.showPage()
         except (ValueError,KeyError) as e:
             raise ValueError('Seite %d: %s'%(n,e)) from e
